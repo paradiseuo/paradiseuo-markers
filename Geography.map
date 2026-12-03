@@ -1,0 +1,218 @@
+3
++BODYOFWATER: 2340 322 0 Lost Hope Bay 
++BODYOFWATER: 1496 472 0 Arrow's Point Bay 
++BODYOFWATER: 2154 1054 0 Loch Lake 
++BODYOFWATER: 1584 1830 0 Brittany Bay 
++BODYOFWATER: 5789 2430 0 Sok' Gah 
++BODYOFWATER: 5937 2660 0 Sea of Harmony 
++BODYOFWATER: 3564 2675 0 Salt Lake 
++BODYOFWATER: 5274 2883 0 J'Fer Sok 
++BODYOFWATER: 5902 3106 0 Shallow Sea 
++BODYOFWATER: 1728 3200 0 Hart Lake 
++BODYOFWATER: 5360 3396 0 The Ru 
++BODYOFWATER: 5804 3468 0 The Gentle River 
++BODYOFWATER: 5260 3737 0 Cibilo Creek 
++BODYOFWATER: 5838 3766 0 The Gentle River 
++BODYOFWATER: 5457 3831 0 The Ru 
++BODYOFWATER: 5771 4050 0 Tortoise Lagoon 
++BRIDGE: 1009 2666 0 Bridge of the Two Kings 
++BRIDGE: 1778 2848 0 Bridge 
++BRIDGE: 1789 2923 0 Bridge 
++DUNGEON: 1996 80 0 Ice 
++DUNGEON: 2042 226 0 Wrong 
++DUNGEON: 4111 429 0 Deceit 
++DUNGEON: 1361 890 0 Wind 
++DUNGEON: 2499 916 0 Covetous 
++DUNGEON: 1296 1082 0 Despise 
++DUNGEON: 1014 1434 0 Orc Cave 
++DUNGEON: 512 1559 0 Shame 
++DUNGEON: 5203 2328 0 Ice 
++DUNGEON: 1176 2635 0 Destard 
++DUNGEON: 5757 2909 0 Fire 
++DUNGEON: 5426 3120 0 Terathan Keep 
++DUNGEON: 2922 3402 0 Fire 
++DUNGEON: 4722 3814 0 Hythloth 
++GRAVEYARD: 2753 867 0 Vesper Cemetery 
++GRAVEYARD: 2437 1104 0 Cemetery 
++GRAVEYARD: 722 1117 0 Yew Cemetery 
++GRAVEYARD: 3529 1141 0 Nujel'm Cemetery 
++GRAVEYARD: 4541 1319 0 Moonglow Cemetery 
++GRAVEYARD: 1371 1482 0 Britain Cemetery 
++GRAVEYARD: 1283 3731 0 Jhelom Cemetery 
++ISLAND: 1386 362 0 Three Tile Island 
++ISLAND: 1504 365 0 Dot Island 
++ISLAND: 4112 532 0 Dagger Isle 
++ISLAND: 4524 1216 0 Verity Isle 
++ISLAND: 2049 1952 0 Ocarina Isle 
++ISLAND: 1704 1996 0 Eiffel Island 
++ISLAND: 2188 2000 0 Blanche Island 
++ISLAND: 452 2060 0 Iver's Rounding 
++ISLAND: 1916 2092 0 Marble Island 
++ISLAND: 2100 2108 0 Horseshoe Island 
++ISLAND: 2953 2168 0 Skull Island 
++ISLAND: 2003 2746 0 Paladin Isle 
++ISLAND: 2122 2755 0 Barrier Isle 
++ISLAND: 1081 3155 0 Dragon Isle 
++ISLAND: 2355 3431 0 Bald Island 
++ISLAND: 4618 3458 0 Isle of the Avatar 
++ISLAND: 1140 3524 0 North Jhelom Island 
++ISLAND: 2962 3537 0 Isle of Deeds 
++ISLAND: 2461 3583 0 Temple Island 
++ISLAND: 1432 3670 0 Valorian Isles 
++ISLAND: 2145 3961 0 Amoeba Island 
++ISLAND: 2481 3967 0 Valor Island 
++ISLAND: 1440 3998 0 South Jhelom Island 
++LANDMARK: 2590 532 0 Mining Camp 
++LANDMARK: 3342 576 0 Trappers' Huts 
++LANDMARK: 1015 704 0 Yew Crypts 
++LANDMARK: 957 708 0 Yew Crypts 
++LANDMARK: 1820 722 0 Guard Outpost 
++LANDMARK: 965 762 0 Yew Crypts 
++LANDMARK: 295 764 0 Britannia Prison 
++LANDMARK: 2059 804 0 Stonegate 
++LANDMARK: 1015 823 0 Yew Crypts 
++LANDMARK: 635 851 0 Empath Abbey 
++LANDMARK: 1256 865 0 Training Tower 
++LANDMARK: 370 899 0 Court of Truth 
++LANDMARK: 2273 927 0 Guard Outpost 
++LANDMARK: 4312 1000 0 The Lycaeum 
++LANDMARK: 1039 1080 0 Guard Outpost 
++LANDMARK: 1938 1147 0 Guard Outpost 
++LANDMARK: 5291 1169 0 Jail 
++LANDMARK: 750 1308 0 Guard Outpost 
++LANDMARK: 4511 1376 0 Moonglow Zoo 
++LANDMARK: 1530 1428 0 Lord Blackthorn's Castle 
++LANDMARK: 720 1480 0 Guard Outpost 
++LANDMARK: 850 1546 0 Grizelda's Home 
++LANDMARK: 1323 1624 0 Lord British's Castle 
++LANDMARK: 572 1636 0 Waterfall 
++LANDMARK: 853 1687 0 Brigand Camp 
++LANDMARK: 960 1762 0 Guard Outpost 
++LANDMARK: 1012 1937 0 Britain/Yew/Skara Brae Crossroads 
++LANDMARK: 1415 2105 0 Guard Outpost 
++LANDMARK: 5855 2469 0 Wyvern Isle 
++LANDMARK: 1680 2471 0 Guard Outpost 
++LANDMARK: 1682 2675 0 Guard Outpost 
++LANDMARK: 1152 2958 0 Lizardman Fort 
++LANDMARK: 4593 3565 0 Fire Temple 
++POINT: 2472 66 0 Mining Cave 
++POINT: 2441 94 0 Mining Cave 
++POINT: 2427 177 0 Mining Cave 
++POINT: 3921 202 0 Ice Cave 
++POINT: 1991 263 0 Mining Cave 
++POINT: 4044 314 0 Mining Cave 
++POINT: 1941 323 0 Mining Cave 
++POINT: 1919 374 0 Mining Cave 
++POINT: 4065 439 0 Mining Cave 
++POINT: 2604 455 0 Mining Cave 
++POINT: 2558 499 0 Mining Cave 
++POINT: 2350 811 0 Mining Cave 
++POINT: 2334 830 0 Mining Cave 
++POINT: 1812 850 0 Mining Cave 
++POINT: 2539 884 0 Mining Cave 
++POINT: 2572 887 0 Mining Cave 
++POINT: 2455 896 0 Mining Cave 
++POINT: 2383 914 0 Mining Cave 
++POINT: 1824 1029 0 Mining Cave 
++POINT: 1265 1251 0 Mining Cave 
++POINT: 356 1460 0 Mining Cave 
++POINT: 996 1600 0 Mining Cave 
++POINT: 772 1694 0 Mining Cave 
++POINT: 1260 2652 0 Mining Cave 
++POINT: 1116 2663 0 Mining Cave 
++POINT: 1368 2730 0 Mining Cave 
++POINT: 1500 2830 0 Mining Cave 
++POINT: 1651 2890 0 Valley Tunnel 
++POINT: 1421 2896 0 Mining Cave 
++POINT: 4554 3172 0 Mining Cave 
++POINT: 4592 3303 0 Mining Cave 
++POINT: 4813 3636 0 Mining Cave 
++POINT: 4816 3662 0 Mining Cave 
++POINT: 4766 3770 0 Mining Cave 
++POINT: 4605 3823 0 Mining Cave 
++RUINS: 2582 1117 0 Ruins 
++RUINS: 569 1310 0 Ruins 
++RUINS: 2176 1372 0 Cove Orc Fort 
++RUINS: 758 1403 0 Ruins 
++RUINS: 632 1484 0 Orc Fort 
++RUINS: 475 1655 0 Ruins 
++RUINS: 1824 2415 0 Ruins 
++RUINS: 5767 2618 0 Ophidian Temple 
++RUINS: 4459 3106 0 Ruins 
++RUINS: 1055 3137 0 Ruins 
++RUINS: 1846 3203 0 Ruins 
++RUINS: 5388 3230 0 Haunted Ruins 
++RUINS: 2178 3367 0 Ruins 
++RUINS: 1608 3372 0 Ruins 
++RUINS: 2023 3382 0 Ruins 
++RUINS: 1928 3420 0 Ruins 
++RUINS: 1747 3439 0 Ruins 
++RUINS: 5211 3611 0 Orc Fort 
++RUINS: 5219 3645 0 City of the Dead 
++SCENIC: 2452 79 0 The North Mines 
++SCENIC: 1184 206 0 Flower Grove 
++SCENIC: 2587 492 0 The East Mines 
++SCENIC: 1317 535 0 Waterfall 
++SCENIC: 2533 654 0 Gypsy Camp 
++SCENIC: 4708 1116 0 Telescope 
++SCENIC: 1146 2215 0 Hedge Maze 
++SCENIC: 784 2242 0 Ranger Huts 
++SCENIC: 1712 3005 0 Waterfall 
++SCENIC: 1736 3378 0 Palm Grove 
++SHRINE: 3355 289 0 Shrine of Sacrifice 
++SHRINE: 4212 563 0 Shrine of Honesty 
++SHRINE: 1300 633 0 Shrine of Justice 
++SHRINE: 1458 844 0 Shrine of Chaos 
++SHRINE: 1858 874 0 Shrine of Compassion 
++SHRINE: 1595 2490 0 Shrine of Spirituality 
++SHRINE: 1723 3527 0 Shrine of Honor 
++SHRINE: 4274 3697 0 Shrine of Humility 
++SHRINE: 2491 3933 0 Shrine of Valor 
++TERRAIN: 2500 42 0 Crescent Mountain 
++TERRAIN: 1970 80 0 Ice Mountain 
++TERRAIN: 1188 136 0 Candelabra Point 
++TERRAIN: 2560 142 0 High Steppes 
++TERRAIN: 1942 264 0 Prison Peak 
++TERRAIN: 4024 364 0 Frozen Mountains 
++TERRAIN: 3116 440 0 Windemere Wood 
++TERRAIN: 2576 448 0 Mount Kendall 
++TERRAIN: 2160 834 0 Bloody Plains 
++TERRAIN: 1928 864 0 Desert of Compassion 
++TERRAIN: 2469 879 0 Mountains of Avarice 
++TERRAIN: 900 914 0 Deep Forest 
++TERRAIN: 1536 992 0 Valley of Chaos 
++TERRAIN: 1740 994 0 Serpent's Pass 
++TERRAIN: 2034 1004 0 Bog of Desolation 
++TERRAIN: 1556 1052 0 Forest of Samlethe 
++TERRAIN: 1176 1228 0 Serpent's Spine Mountains 
++TERRAIN: 1028 1368 0 Rat Valley 
++TERRAIN: 805 1463 0 Grove of Love 
++TERRAIN: 568 1540 0 Peaks of Disgrace 
++TERRAIN: 1250 1734 0 Crimson Plains 
++TERRAIN: 1372 2294 0 Spiritwood 
++TERRAIN: 1948 2320 0 Fens of the Dead 
++TERRAIN: 5382 2343 0 Kos Heb 
++TERRAIN: 5954 2363 0 Kos Heb 
++TERRAIN: 5706 2534 0 Reb'Gab Haras 
++TERRAIN: 5164 2606 0 Wyvern Point 
++TERRAIN: 5543 2618 0 The Oasis 
++TERRAIN: 1336 2636 0 Dragonhame Mountain 
++TERRAIN: 5604 2742 0 Y'nah Teb 
++TERRAIN: 5139 2903 0 Cyclops Valley 
++TERRAIN: 5724 2923 0 Sak Teb 
++TERRAIN: 6028 2933 0 Terra Sanctum 
++TERRAIN: 1673 2968 0 Hidden Valley 
++TERRAIN: 5542 2999 0 Beggar's Gorge 
++TERRAIN: 1528 3068 0 Southern Jungle 
++TERRAIN: 4540 3192 0 Solitary Mountain 
++TERRAIN: 1566 3212 0 Northpeak 
++TERRAIN: 5265 3270 0 Damwin Thicket 
++TERRAIN: 1616 3296 0 Southpeak 
++TERRAIN: 1848 3332 0 Southern Jungle 
++TERRAIN: 5978 3447 0 Hopper's Bog 
++TERRAIN: 5470 3515 0 Serpents Cousins 
++TERRAIN: 2130 3616 0 Cape of Heroes 
++TERRAIN: 4652 3656 0 Rock Ridge 
++TERRAIN: 4484 3732 0 Lava Pool 
++TERRAIN: 4740 3736 0 Codex Mountain 
+-POINTOFINTEREST: 303 947 0 Hidden Cave? (Click ground) 

@@ -1,0 +1,1668 @@
+3
++TERRAIN: 2500 42 1 Crescent Mountain 
++TERRAIN: 1970 80 1 Ice Mountain 
++TERRAIN: 1188 136 1 Candelabra Point 
++TERRAIN: 2560 142 1 High Steppes 
++SCENIC: 1184 206 1 Flower Grove 
++TERRAIN: 1942 264 1 Prison Peak 
++BODYOFWATER: 2340 322 1 Lost Hope Bay 
++ISLAND: 1386 362 1 Three Tile Island 
++TERRAIN: 4024 364 1 Frozen Mountains 
++ISLAND: 1504 365 1 Dot Island 
++TERRAIN: 3116 440 1 Windemere Wood 
++TERRAIN: 2576 448 1 Mount Kendall 
++BODYOFWATER: 1496 472 1 Arrow's Point Bay 
++ISLAND: 4112 532 1 Dagger Isle 
++SCENIC: 1317 535 1 Waterfall 
++LANDMARK: 3342 576 1 Trappers' Huts 
++LANDMARK: 1015 704 1 Yew Crypts 
++LANDMARK: 957 708 1 Yew Crypts 
++LANDMARK: 1820 722 1 Guard Outpost 
++LANDMARK: 965 762 1 Yew Crypts 
++LANDMARK: 2059 804 1 Stonegate 
++LANDMARK: 1015 823 1 Yew Crypts 
++TERRAIN: 2160 834 1 Bloody Plains 
++TERRAIN: 1928 864 1 Desert of Compassion 
++TERRAIN: 2469 879 1 Mountains of Avarice 
++TERRAIN: 900 914 1 Deep Forest 
++LANDMARK: 2273 927 1 Guard Outpost 
+-POINTOFINTEREST: 303 947 1 Hidden Cave? (Click ground) 
++TERRAIN: 1536 992 1 Valley of Chaos 
++TERRAIN: 2034 1004 1 Bog of Desolation 
++TERRAIN: 1556 1052 1 Forest of Samlethe 
++BODYOFWATER: 2154 1054 1 Loch Lake 
++LANDMARK: 1039 1080 1 Guard Outpost 
++RUINS: 2582 1117 1 Ruins 
++LANDMARK: 1938 1147 1 Guard Outpost 
++ISLAND: 4524 1216 1 Verity Isle 
++TERRAIN: 1176 1228 1 Serpent's Spine Mountains 
++LANDMARK: 750 1308 1 Guard Outpost 
++RUINS: 569 1310 1 Ruins 
+-POINTOFINTEREST: 3728 1360 1 Chessboard 
++TERRAIN: 1028 1368 1 Rat Valley 
++RUINS: 758 1403 1 Ruins 
++TERRAIN: 805 1463 1 Grove of Love 
++LANDMARK: 720 1480 1 Guard Outpost 
++TERRAIN: 568 1540 1 Peaks of Disgrace 
++LANDMARK: 850 1546 1 Grizelda's Home 
++LANDMARK: 572 1636 1 Waterfall 
++RUINS: 475 1655 1 Ruins 
++LANDMARK: 853 1687 1 Brigand Camp 
++TERRAIN: 1250 1734 1 Crimson Plains 
++LANDMARK: 960 1762 1 Guard Outpost 
++BODYOFWATER: 1584 1830 1 Brittany Bay 
++LANDMARK: 1012 1937 1 Britain/Yew/Skara Brae Crossroads 
++ISLAND: 2049 1952 1 Ocarina Isle 
++ISLAND: 1704 1996 1 Eiffel Island 
++ISLAND: 2188 2000 1 Blanche Island 
++ISLAND: 452 2060 1 Iver's Rounding 
++ISLAND: 1916 2092 1 Marble Island 
++LANDMARK: 1415 2105 1 Guard Outpost 
++ISLAND: 2100 2108 1 Horseshoe Island 
++ISLAND: 2953 2168 1 Skull Island 
++SCENIC: 784 2242 1 Ranger Huts 
++TERRAIN: 1372 2294 1 Spiritwood 
++TERRAIN: 1948 2320 1 Fens of the Dead 
++RUINS: 1824 2415 1 Ruins 
++LANDMARK: 5855 2469 1 Wyvern Isle 
++LANDMARK: 1680 2471 1 Guard Outpost 
++TERRAIN: 5706 2534 1 Reb'Gab Haras 
++TERRAIN: 5164 2606 1 Wyvern Point 
++TERRAIN: 1336 2636 1 Dragonhame Mountain 
++BRIDGE: 1009 2666 1 Bridge of the Two Kings 
++LANDMARK: 1682 2675 1 Guard Outpost 
++BODYOFWATER: 3564 2675 1 Salt Lake 
++ISLAND: 2003 2746 1 Paladin Isle 
++LANDMARK: 1152 2958 1 Lizardman Fort 
++TERRAIN: 1673 2968 1 Hidden Valley 
++TERRAIN: 1528 3068 1 Southern Jungle 
++RUINS: 4459 3106 1 Ruins 
++RUINS: 1055 3137 1 Ruins 
++ISLAND: 1081 3155 1 Dragon Isle 
++TERRAIN: 4540 3192 1 Solitary Mountain 
++BODYOFWATER: 1728 3200 1 Hart Lake 
++RUINS: 1846 3203 1 Ruins 
++TERRAIN: 1566 3212 1 Northpeak 
++RUINS: 5388 3230 1 Haunted Ruins 
++TERRAIN: 1616 3296 1 Southpeak 
++TERRAIN: 1848 3332 1 Southern Jungle 
++RUINS: 2178 3367 1 Ruins 
++RUINS: 1608 3372 1 Ruins 
++SCENIC: 1736 3378 1 Palm Grove 
++RUINS: 2023 3382 1 Ruins 
++RUINS: 1928 3420 1 Ruins 
++ISLAND: 2355 3431 1 Bald Island 
++RUINS: 1747 3439 1 Ruins 
++ISLAND: 4618 3458 1 Isle of the Avatar 
++ISLAND: 1140 3524 1 North Jhelom Island 
++ISLAND: 2962 3537 1 Isle of Deeds 
++LANDMARK: 4593 3565 1 Fire Temple 
++ISLAND: 2461 3583 1 Temple Island 
++TERRAIN: 2130 3616 1 Cape of Heroes 
++TERRAIN: 4652 3656 1 Rock Ridge 
++ISLAND: 1432 3670 1 Valorian Isles 
++TERRAIN: 4484 3732 1 Lava Pool 
++TERRAIN: 4740 3736 1 Codex Mountain 
++ISLAND: 2145 3961 1 Amoeba Island 
++ISLAND: 2481 3967 1 Valor Island 
++ISLAND: 1440 3998 1 South Jhelom Island 
+-EXIT: 5904 16 1 Hythloth 
++TELEPORTER: 5217 18 1 to town 
+-INN: 5165 30 1 Seeker's Inn 
+-INN: 5310 34 1 bunkhouse 
+-BAKER: 5351 56 1 Mage's Appetite 
+-POINTOFINTEREST: 5251 58 1 park 
+-MAGE: 5148 60 1 Wind Alchemy 
++TELEPORTER: 5199 71 1 to park 
+-BANK: 5346 74 1 Wind Bank 
++SCENIC: 2452 79 1 The North Mines 
++DUNGEON: 1996 80 1 Ice 
+-TAILOR: 5203 86 1 Windy Clothes 
+-MAGE: 5301 88 1 The Alchemist of Wind 
+-PROVISIONER: 5154 97 1 Mage's Things 
++TOWN: 5252 104 1 Wind 
+-EXIT: 428 112 2 Sorcerer Dungeon 
+-EXIT: 1980 116 2 Exodus Lair 
+-REAGENTS: 5215 117 1 Magical Supplies 
+-HEALER: 5263 129 1 Wind Healer 
+-EXIT: 5396 129 1 Shame 
+-LIBRARY: 5238 144 1 The Learned Mage 
+-EXIT: 5875 147 1 Ice (LL) 
+-EXIT: 5191 152 1 to surface 
++SCENIC: 1738 174 2 volcanic basin 
+-INN: 5218 175 1 Windy Inn 
+-LIBRARY: 5243 179 1 Seat of Knowledge 
++POINT: 1095 197 3 tunnel 
++LANDMARK: 758 208 2 cyclops camp 
++SHRINE: 529 212 2 Shrine of Valor 
++MOONGATE: 528 216 2 Valor Moongate 
++MOONGATE: 1721 218 2 Chaos Moongate 
++POINT: 2404 218 1 passage to Lost Lands 
++DUNGEON: 976 220 4 Fan Dancer Dojo 
++DUNGEON: 2042 226 1 Wrong 
++TERRAIN: 792 228 4 Beetlescape 
++SHRINE: 1749 234 2 Shrine of Chaos 
+-EXIT: 5882 243 1 Ice (B) 
+-POINT: 5165 246 1 entrance 
++SCENIC: 747 247 2 cyclops garden 
++POINT: 1071 247 3 tunnel 
++TERRAIN: 1028 272 2 Pass of Karnaugh 
++SHRINE: 3355 289 1 Shrine of Sacrifice 
++SCENIC: 1701 291 2 statue room 
++LANDMARK: 1668 292 2 Montor 
++HEALER: 682 297 2 healer's hut 
++POINT: 1658 304 3 tunnel 
++POINT: 1414 317 2 ancient wyrm's lair 
+-EXIT: 2188 319 2 Rock Dungeon 
++RUINS: 2192 327 3 Grimswind Ruins 
++POINT: 1811 359 3 tunnel 
++BODYOFWATER: 495 370 2 Pormir Felwis 
+-STABLE: 2526 375 1 Stables 
++TERRAIN: 1580 384 3 Northern Crags 
++SCENIC: 473 385 4 Homare's Eye 
+-TAVERN: 2475 397 1 The Barnacle 
+-POINTOFINTEREST: 320 406 4 Bushido Dojo 
+-BUTCHER: 2438 410 1 The Slaughtered Cow 
++LANDMARK: 580 420 2 Terort Skitas "Temple of Knowledge" 
++BODYOFWATER: 1620 420 2 Termir Flam "The Lake of Fire" 
++TOWN: 1380 425 2 gypsy caravan 
+-PROVISIONER: 2453 425 1 The Old Miners' Supplies 
++DUNGEON: 556 427 2 Sorcerer Dungeon 
++LANDMARK: 946 427 2 Gargoyle Mining Camp 
+-STABLE: 1388 428 2 animal pen 
+-HEALER: 1407 428 2 healer's hut 
+-WARRIORSGUILD: 2482 428 1 The New World Order 
++DUNGEON: 4111 429 1 Deceit 
++POINT: 1628 432 3 tunnel 
+-MINERSGUILD: 2505 432 1 The Golden Pick Axe 
+-BUTCHER: 1400 434 2 a butcher 
+-GUILD: 2434 438 1 Counselor's Guild 
+-MAGE: 1394 441 2 a mage 
++TERRAIN: 1460 448 2 Alexandretta's Bowl 
++POINT: 911 451 2 Exit to Ilshenar 
++DUNGEON: 548 454 2 Sorcerer Dungeon 
++POINT: 2157 456 3 tunnel 
+-TINKER: 2461 457 1 Gears and Gadgets 
++RUINS: 856 463 2 undead camp 
++MOONGATE: 1215 467 2 Compassion Moongate 
++BODYOFWATER: 706 469 2 Pormir Harm 
++SCENIC: 728 470 2 stepping stones 
++POINT: 1790 475 3 tunnel 
++SHRINE: 1210 477 2 Shrine of Compassion 
+-CARPENTER: 2513 477 1 The Oak Throne 
++TOWN: 985 481 3 Luna 
+-MINERSGUILD: 2455 487 1 The Matewan 
++SCENIC: 748 489 2 bandstand 
+-POINTOFINTEREST: 1228 489 4 Ferret Racetrack 
++SCENIC: 948 492 2 Volcano 
++SCENIC: 2587 492 1 The East Mines 
++LANDMARK: 753 493 2 Gwenno's Memorial 
++DUNGEON: 940 502 2 Volcanic Lair 
++SHRINE: 976 510 3 Shrine of Wisdom 
+-BLACKSMITH: 981 510 3 Shining Blades 
+-PROVISIONER: 994 510 3 Open Market 
+-CARPENTER: 1005 510 3 Hardwoods and More 
++POINT: 1195 511 3 Horus' Cave 
++LANDMARK: 1044 519 2 Savage Camp 
+-BANK: 992 520 3 Luna Bank 
+-INN: 1005 522 3 Paladin's Stopover 
+-POINTOFINTEREST: 2465 522 1 statues 
++TOWN: 2502 522 1 Minoc 
++RUINS: 875 524 2 ruined villa 
+-TANNER: 2524 524 1 The Stretched Hide 
++MOONGATE: 1015 527 3 Luna Moongate 
+-POINTOFINTEREST: 2429 528 1 Minoc Town Hall 
+-TAILOR: 981 530 3 Clothier's Colors 
+-MAGE: 1005 530 3 Sage's Refuge 
++LANDMARK: 2590 532 1 Mining Camp 
+-HEALER: 284 536 2 healer's hut 
+-HEALER: 575 537 2  
+-PROVISIONER: 1598 539 2 a provisioner 
+-JEWELER: 1605 541 2 a jeweler 
++RUINS: 1516 542 2 Ancient Citadel 
+-HEALER: 1235 543 2 healer's hut 
++RUINS: 512 546 2 bandit encampment 
+-HEALER: 1628 548 2 healer's hut 
+-PROVISIONER: 2532 548 1 The Survival Shop 
++TOWN: 1608 550 2 Desert Outpost 
+-TAILOR: 1600 552 2 a tailor 
+-BANK: 2503 552 1 Bank of Minoc 
+-BANK: 1226 554 2 a bank 
+-INN: 1620 554 2 an inn 
+-BARD: 2424 555 1 The Mystical Lute 
+-BANK: 1610 556 2 a bank 
+-STABLE: 1225 563 2 animal pen 
++SHRINE: 4212 563 1 Shrine of Honesty 
+-BLACKSMITH: 2471 564 1 The Forgery 
++TOWN: 1240 565 2 gypsy caravan 
+-MAGE: 840 571 2 Ter-Ort-Lem 
++POINT: 2082 574 3 tunnel 
+-ARMS: 2533 576 1 Warrior's Battle Gear 
+-BLACKSMITH: 1261 582 2 a forge 
++POINT: 1236 583 2 Entrance to Central Area 
+-ARMS: 808 586 2 Angra-Char-In-Lem 
+-HEALER: 872 586 2 In-Mani-Lem 
+-TINKER: 1253 588 2 a tinker 
++POINT: 1140 593 2 Exit to Ilshenar 
+-HEALER: 2577 599 1 The Healing Hand 
+-PROVISIONER: 824 602 2 Ben-In-Lem 
+-BANK: 855 603 2 Atri-Aur 
+-TAILOR: 896 610 2 Skis-In-Lem 
+-MAGE: 1505 611 2 a mage 
+-BAKER: 1514 611 2  
+-ARMS: 1497 614 2 an armourer 
++TERRAIN: 1388 616 3 Crystal Fens 
+-GUILD: 792 617 2 Lap-In-Lem 
+-STABLE: 1499 619 2 the stables 
+-HEALER: 1518 619 2 healer's hut 
++BODYOFWATER: 993 620 2 Oasis 
+-TAILOR: 2961 621 1 The Spinning Wheel 
++TOWN: 1506 622 2 Desert Outpost 
+-LIBRARY: 869 625 2 Librum 
++MOONGATE: 271 629 4 Homare-Jima Gate 
+-EXIT: 5588 632 1 Despise 
+-EXIT: 5825 632 1 Wrong 
++SHRINE: 1300 633 1 Shrine of Justice 
++LANDMARK: 939 637 3 Grand Arena 
++TERRAIN: 966 637 2 Desert 
+-PROVISIONER: 2992 638 1 The Adventurer's Supplies 
+-EXIT: 5188 638 1 Deceit 
+-TINKER: 766 641 2 Atri-Ben-In-Ailem 
+-POINTOFINTEREST: 792 641 2 Fountain 
++TOWN: 836 641 2 Ver Lor Reg 
++SCENIC: 2533 654 1 Gypsy Camp 
+-MAGE: 2892 654 1 The Bubbling Brew 
+-LIBRARY: 868 657 2 Librum 
++TERRAIN: 1352 664 2 glacier 
+-INN: 665 665 2 The Deuce's Vinculum Inn 
+-BLACKSMITH: 792 665 2 Zhel-In-Lem 
++POINT: 710 667 2 Entrance to Central Area 
+-MAGE: 2918 672 1 The Magical Light 
+-GUILD: 894 673 2 Ter-An-Eks-Por 
++TERRAIN: 911 675 4 Hiryu Forest 
+-PROVISIONER: 826 679 2 Ben-In-Lem 
+-BANK: 854 680 2 Atri-Aur 
+-BANK: 2881 684 1 The Mint of Vesper 
+-GUILD: 872 686 2 Lap-In-Lem 
+-POINTOFINTEREST: 39 688 2 Dragon's Egg 
++MOONGATE: 2702 692 1 Minoc Moongate 
+-ARMS: 808 697 2 Anglo-In-Lem 
+-JEWELER: 859 698 2 Klar-Lap-In-Lem 
++SCENIC: 1038 701 2 Tribal Berry Orchard 
++LANDMARK: 1091 703 2 Controller Tower 
+-GATE: 1200 704 2 Entrance 
+-BEEKEEPER: 2957 705 1 The Busy Bees 
+-INN: 840 707 2 Ter-Zu 
+-PAINTER: 2906 710 1 The Colored Canvass 
+-JEWELER: 2882 723 1 The Shimmering Jewel 
++MOONGATE: 744 724 2 Honor Moongate 
++SCENIC: 1269 727 2 Hay Fields 
++SHRINE: 748 731 2 Shrine of Honor 
++LANDMARK: 1238 733 2 Savage Clan Settlement 
++SCENIC: 1280 734 2 Reagent Garden 
+-MINERSGUILD: 2855 734 1 The Ore of Vesper 
++TERRAIN: 1124 739 2 Swamp 
+-OTHER: 2891 744 1 The Musician's Hall 
+-EXIT: 84 750 2 Volcanic Lair 
++MOONGATE: 771 754 1 Yew Moongate 
+-BAKER: 2998 760 1 The Twisted Oven 
++SCENIC: 1201 762 2 Hay Fields 
++SCENIC: 1211 763 2 Vegetable Patch 
++LANDMARK: 295 764 1 Britannia Prison 
+-MARKET: 3019 766 1 Farmer's Market 
+-OTHER: 1288 769 2 Burning Corpse 
+-BUTCHER: 2992 776 1 The Butcher's Knife 
++DUNGEON: 829 779 2 Exodus Lair 
++POINTOFINTEREST: 1280 779 2 Ridgeback Pen 
+-MARKET: 3018 785 1 Fisherman's Warf 
++LANDMARK: 318 789 1 to lighthouse 
+-TINKER: 2899 790 1 The Gadget's Corner 
++POINTOFINTEREST: 979 796 2 Earth Elemental Camp 
+-CARPENTER: 2917 798 1 The Hammer and Nail 
+-ARMS: 2835 805 1 Warrior's Companion 
+-INN: 610 810 1 Abbey Innkeeper 
+-FLETCHER: 2861 812 1 The Ranger's Tool 
+-FISHERMANSGUILD: 2963 813 1 The Fisherman's Guild 
++BODYOFWATER: 1128 816 2 Pormir Priin "River of Unity" 
+-SHIPWRIGHT: 2997 819 1 The Majestic Boat 
++LANDMARK: 647 820 2 ratman villa 
+-BANK: 652 820 1 Abbey Banker 
+-POINTOFINTEREST: 553 826 1 Yew Mill 
+-DOCKS: 3034 827 1 Vesper Docks 
+-EXIT: 2114 830 2 Blood Dungeon 
++TOWN: 2884 839 1 Vesper 
++SHRINE: 1458 844 1 Shrine of Chaos 
+-REAGENTS: 2992 844 1 The Magician's Friend 
++TELEPORTER: 4540 845 1 portal to Papua (recdu) 
++LANDMARK: 635 851 1 Empath Abbey 
+-ARMS: 2865 852 1 The Ironworks 
+-HEALER: 2920 856 1 Healer of Vesper 
+-MAGESGUILD: 4545 860 1 Encyclopedia Magicka 
++RUINS: 337 864 2 ruins 
++LANDMARK: 1256 865 1 Training Tower 
++GRAVEYARD: 2753 867 1 Vesper Cemetery 
++DUNGEON: 811 874 2 Serpentine Passage 
++SHRINE: 1858 874 1 Shrine of Compassion 
++DUNGEON: 1490 879 2 Spider Cave 
++TELEPORTER: 1516 879 2 to Reg Volom (the island) 
++TERRAIN: 480 882 2 lava vent 
+-TAILOR: 2840 885 1 The Spinning Wheel 
+-INN: 2962 885 1 Vesper Youth Hostel 
+-POINTOFINTEREST: 618 886 1 Ye Olde Winery 
++GRAVEYARD: 327 889 2 graveyard 
++DUNGEON: 1361 890 1 Wind 
++TERRAIN: 1372 892 3 Divide of the Abyss 
++LANDMARK: 2775 893 1 passage to Lost Cemetery 
++LANDMARK: 370 899 1 Court of Truth 
+-WARRIORSGUILD: 2841 907 1 The Champion's of Light 
+-TAVERN: 2901 908 1 The Marsh Hall 
++DUNGEON: 1420 910 2 Reg Nox [Spider Cave] 
++DUNGEON: 2499 916 1 Covetous 
++DUNGEON: 664 929 2 Ilshen's Tomb 
++RUINS: 653 933 2 ruined tower 
+-CUSTOMS: 2944 934 1 Vesper Customs 
++TOWN: 504 942 1 Yew 
+-GUILD: 2843 944 1 Counselor's Guild 
++SCENIC: 596 946 2 a flowstone surrounded by runes 
++LANDMARK: 18 950 2 The Oracle 
+-HEALER: 1093 955 2 a healing temple 
++RUINS: 1249 955 2 Bet-Lem Reg 
+-HEALER: 532 958 1 Healer of Yew 
++TERRAIN: 1447 964 2 spider wood 
++SCENIC: 1675 965 2 harpy nest 
+-BOWYER: 564 968 1 The Sturdy Bow 
+-INN: 2782 969 1 The Ironwood Inn 
+-GUILD: 616 980 1 Counselor's Guild 
++TELEPORTER: 2618 980 1 gate to Buccaneer's Den 
+-POINTOFINTEREST: 2743 980 1 Vesper Guard Tower 
+-POINTOFINTEREST: 2923 981 1 Vesper Museum 
+-TANNER: 517 986 1 The Tanned Hide 
++LANDMARK: 917 993 2 watchpost 
+-EXIT: 1787 993 2 Spider Cave 
+-BAKER: 559 995 1 The Jolly Baker 
+-TANNER: 2860 999 1 Tanner's Shop 
++LANDMARK: 894 1000 2 dam 
++LANDMARK: 4312 1000 1 The Lyceaeum 
++RUINS: 1586 1004 2 abandoned building 
++SHRINE: 985 1005 2 Shrine of Justice 
+-EXIT: 5244 1007 1 Destard 
+-BUTCHER: 529 1008 1 Yew's Finest Cuts 
++MOONGATE: 987 1011 2 Justice Moongate 
++SHRINE: 287 1013 2 Shrine of Humility 
+-CARPENTER: 570 1015 1 Bloody Thumb Woodworks 
++MOONGATE: 281 1016 2 Humility Moongate 
++DUNGEON: 1363 1032 2 Spectre Dungeon 
++SCENIC: 1197 1034 2 giant yew tree 
+-SHIPWRIGHT: 634 1038 1 Great Oak Vessels 
+-DOCKS: 4406 1038 1 Moonglow Docks 
++TERRAIN: 219 1049 4 Crane Marsh 
+-INN: 1560 1049 2 Twin Oaks Tavern 
+-HEALER: 1364 1051 2 ethereal fortress' healer 
++LANDMARK: 821 1060 2 Mistas 
+-TAILOR: 4458 1060 1 Scholar's Cut 
+-PAINTER: 4525 1060 1 Academy of Arts 
+-PROVISIONER: 4417 1064 1 The Scholar's Goods 
+-INN: 4484 1064 1 Moonglow Student Hostel 
+-BAKER: 4392 1068 1 Mage's Bread 
++LANDMARK: 1362 1073 2 Reg Volom 
++LANDMARK: 1675 1074 2 tower 
++DUNGEON: 1296 1082 1 Despise 
+-CARPENTER: 4416 1085 1 The Mage's Seat 
+-MARKET: 4481 1085 1 Farmer's Market 
+-HEALER: 647 1087 1 Deep Forest Healing 
+-HEALER: 4392 1089 1 Moonglow Healer 
+-MAGE: 4448 1090 1 Moonglow's Finest Alchemy 
++GRAVEYARD: 2437 1104 1 cemetery 
++TELEPORTER: 1363 1105 2 to spider cave 
+-EXIT: 1982 1106 2 Spectre Dungeon 
+-REAGENTS: 4416 1112 1 Moonglow Reagent Shop 
+-POINTOFINTEREST: 2212 1115 1 watchtower 
++SCENIC: 4708 1116 1 Telescope 
++GRAVEYARD: 722 1117 1 Yew Cemetery 
+-ARMS: 4392 1117 1 The Mighty Axe 
++TOWN: 4457 1117 1 Moonglow 
++BODYOFWATER: 1316 1120 2 Termir Ilshen "Ilshen's Lake" 
++LANDMARK: 1442 1122 2 small lumber camp 
++TELEPORTER: 4442 1122 1 teleporter park 
+-GUILD: 4478 1126 1 Counselor's Guild 
++TOWN: 1200 1127 2 Lakeshire [Mireg] 
+-REAGENTS: 4416 1133 1 Herbal Splendor 
+-BUTCHER: 4395 1137 1 The Fatted Calf 
++RUINS: 360 1140 2 undead fort 
++LANDMARK: 575 1140 2 abandoned tower 
++GRAVEYARD: 3529 1141 1 Nujel'm Cemetery 
+-INN: 774 1144 2 Mistas Regsit 
++TERRAIN: 2172 1144 3 Corrupted Forests 
+-BOWYER: 624 1147 1 Great Oak Bowyer 
++LANDMARK: 939 1147 3 Brigand Camp 
++RUINS: 1069 1151 2 ratman camp 
++DUNGEON: 1030 1154 2 Ter Anra [ratman mine] 
++DUNGEON: 576 1156 2 Ilshen's Tomb 
+-BANK: 4471 1156 1 First Bank of Moonglow and Tinker's Guild 
+-ARMS: 4440 1162 1 Second Defense Armory 
+-INN: 4401 1165 1 The Scholar's Inn 
++LANDMARK: 5291 1169 1 jail 
+-ARMS: 2217 1170 1 The Warrior's Supplies 
+-BUTCHER: 3555 1171 1 Nujel'm Butcher 
+-JEWELER: 3778 1172 1 Jewel of the Isle 
+-TANNER: 3545 1178 1 Nujel'm Tannery 
++TERRAIN: 736 1180 3 Crumbling Continent 
+-DOCKS: 2256 1181 1 Cove Dock 
+-BLACKSMITH: 3546 1185 1 Nujel'm Blacksmith 
++SCENIC: 1183 1188 2 orchard 
++SCENIC: 1589 1190 2 flowstone 
+-GUILD: 3769 1190 1 Counselor's Guild 
++SCENIC: 1548 1192 2 pool 
+-PROVISIONER: 2216 1192 1 The Farmer's Market 
+-FLETCHER: 3546 1194 1 Nujel'm Bowry 
++TERRAIN: 420 1196 2 Nox Tereg 
+-EXIT: 20 1197 2 Ki-rin Reserve 
+-BARDICGUILD: 3740 1197 1 Bardic Guild 
+-BLACKSMITH: 3554 1202 1 Public Smithing 
+-GATE: 3657 1202 1 City Gates 
+-ILLUSIONISTSGUILD: 4626 1207 1 Masters of Illusion 
+-GATE: 2281 1210 1 town gate 
+-SHIPWRIGHT: 3700 1214 1 Seaborne Ships 
++LANDMARK: 1340 1226 3 Orc Fort 
+-TAVERN: 3770 1228 1 Mystical Spirits 
+-SCENIC: 750 1231 4 Memorial 
+-HEALER: 2245 1231 1 The Healing Hand 
++TOWN: 3600 1231 1 Nujel'm 
+-THEATER: 3739 1231 1 Nujel'm Theater 
++DUNGEON: 1747 1235 2 Blood Dungeon 
++LANDMARK: 1123 1236 2 brigand tower 
++TOWN: 2263 1237 1 Cove 
+-GATE: 401 1251 2 lizardman gate 
++POINT: 2140 1252 2 Dreadhorn's Island 
+-TAVERN: 3736 1255 1 The Silver Bow 
+-GATE: 367 1261 2 lizardman gate 
++SCENIC: 1606 1265 2 forge 
+-TAILOR: 3774 1265 1 Tailor of the Isle 
+-EXIT: 4 1267 2 Ilshen's Tomb [ruined tower] 
++DUNGEON: 2357 1268 3 Doom 
++LANDMARK: 1589 1278 3 Brigand Camp 
++LANDMARK: 907 1283 2 cyclops pyramid 
++SCENIC: 768 1284 2 campfire 
+-POINTOFINTEREST: 3690 1284 1 Nujel'm Palace 
++MOONGATE: 4468 1284 1 Moonglow Moongate 
++MOONGATE: 1174 1286 2 Sacrifice Moongate 
++SHRINE: 1171 1288 2 Shrine of Sacrifice 
+-CARPENTER: 2066 1288 3 Warped Woodworks 
++TOWN: 2020 1292 3 Umbra 
+-JEWELER: 726 1296 4 Good Fortunes Jewelry 
++DUNGEON: 652 1301 2 Wisp Dungeon 
++POINT: 881 1303 2 passage 
+-INN: 3732 1306 1 Restful Slumber 
+-POINTOFINTEREST: 1979 1307 3 training dummy 
++POINT: 857 1312 2 passage 
+-INN: 2039 1317 3 Wailing Banshee Inn 
+-BANK: 3764 1317 1 Bank of Nujel'm 
+-STABLE: 1995 1318 3 Critter Pens 
++GRAVEYARD: 4541 1319 1 Moonglow Cemetery 
++SCENIC: 1318 1328 2 sheep farm 
+-PROVISIONER: 2016 1328 3 Gravedigger's Aparatus 
++POINT: 314 1329 2 Lizardman Passage 
++DUNGEON: 1457 1329 2 Mushroom Caves 
++RUINS: 292 1332 2 lizardman village 
+-TAILOR: 2074 1334 3 Darkweave 
++POINT: 226 1336 2 Lizardman Passage 
+-POINTOFINTEREST: 1962 1339 3 training dumm 
++SHRINE: 1526 1340 2 Shrine of Spirituality 
+-EXIT: 6026 1344 1 Delucia Passage [City of the Dead] 
+-BANK: 2048 1345 3 Umbra Bank 
+-TAVERN: 2030 1350 3 Skeleton Swill 
++SHRINE: 719 1351 2 Shrine of Honesty 
+-BAKER: 2017 1354 3 Ghast Refectory 
+-POINTOFINTEREST: 3727 1361 1 The Chessboard 
++DUNGEON: 904 1362 2 Reg Solvid [Cyclops Dungeon] 
++POINT: 221 1363 2 ancient wyrm's lair 
++RUINS: 412 1363 2 abandoned tower 
++MOONGATE: 722 1366 2 Honesty Moongate 
+-BLACKSMITH: 1984 1367 3 Armoury of Souls 
+-HEALER: 2084 1372 3 Bloodletter's Guild 
++RUINS: 2176 1372 1 Savage Fort 
++LANDMARK: 4511 1376 1 Britannia Royal Zoo 
+-EXIT: 6004 1379 1 Delucia Passage 
+-MAGE: 2024 1383 3 Necromancer Ampitheater 
+-POINTOFINTEREST: 3715 1383 1 Debtor's Prison 
++MOONGATE: 1997 1386 3 Umbra Moongate 
+-POINTOFINTEREST: 3723 1396 1 Nujel'm Court 
+-JEWELER: 2051 1398 3 Lich's Hoard 
+-EXIT: 5899 1410 1 Delucia Passage [Trinsic forest] 
+-SORCERERSGUILD: 4684 1412 1 The Sorcerer's Guild 
+-EXIT: 5792 1415 1 Fire (LL) 
+-EXIT: 5687 1424 1 Fire (B) 
++DUNGEON: 349 1428 2 Ki-rin Reserve 
++LANDMARK: 1530 1428 1 Lord Blackthorn's Castle 
+-EXIT: 6141 1430 1 to Hoppers Bog 
++SHRINE: 369 1432 2 resurrection tree 
++TERRAIN: 429 1433 2 dead forest 
++DUNGEON: 1014 1434 1 Orc Cave 
++TERRAIN: 312 1442 2 Elemental Canyon 
+-EXIT: 155 1474 2 Ilshen's Tomb [abandoned tower] 
++TERRAIN: 1148 1476 3 Broken Mountains 
++GRAVEYARD: 1371 1482 1 Britain Cemetery 
++RUINS: 632 1484 1 Orc Fort 
+-EXIT: 1478 1495 2 Mushroom Caves 
+-EXIT: 6031 1500 1 to Britain 
+-EXIT: 1014 1507 2 Cyclops Dungeon 
++LANDMARK: 1664 1508 3 Brigand Camp 
+-EXIT: 1348 1510 2 ratman mine 
+-GUILD: 1498 1518 1 Counselor's Guild 
+-INN: 1458 1525 1 The North Side Inn 
++LANDMARK: 447 1526 2 fountain 
+-BRIDGE: 1550 1529 1 The Northern Bridge 
++LANDMARK: 478 1531 2 abandoned mage tower 
+-EXIT: 533 1532 2 Serpentine Passage [Mistas] 
+-STABLE: 1510 1543 1 The Bucking Horse Stables 
+-BLACKSMITH: 1418 1547 1 The Hammer and Anvil 
+-MAGE: 1485 1550 1 The Sorcerer's Delight 
+-BARD: 1455 1557 1 Lord British's Conservatory of Music 
++LANDMARK: 437 1558 2 bandstand 
+-CAVALRYGUILD: 1578 1558 1 Cavalry Guild 
++DUNGEON: 512 1559 1 Shame 
+-POINTOFINTEREST: 1635 1561 1 Gazebo 
+-POINTOFINTEREST: 1507 1567 1 Britannia Animal Care 
+-EXIT: 2263 1573 2 Shrine of Companionship 
+-ARMS: 1365 1575 1 The Lord's Arms 
+-MINERSGUILD: 1417 1578 1 The Miner's Guild 
+-FLETCHER: 1470 1578 1 Quality Fletching 
+-BRIDGE: 1520 1578 1 Mage's Bridge 
++LANDMARK: 466 1584 2 statue 
+-ARMS: 1481 1584 1 Strength and Steel 
+-TAVERN: 1620 1586 1 The Salty Dog 
+-LIBRARY: 1409 1590 1 Britain Public Library 
+-THEATER: 1449 1590 1 The King's Men Theater 
+-INN: 1585 1591 1 The Wayfarer's Inn 
+-TAILOR: 1385 1593 1 Lord British's Tailor 
+-CARPENTER: 1430 1597 1 The Saw Horse 
+-MERCHANTSGUILD: 1474 1597 1 The Merchant's Guild 
+-POINTOFINTEREST: 1538 1597 1 The Chamber of Virtue 
+-EXIT: 5340 1599 1 Terathan Keep 
+-BANK: 1655 1606 1 East Britain Bank 
+-HEALER: 1472 1607 1 Healer of Britain 
+-TANNER: 1431 1612 1 The Best Hides of Britain 
+-BAKER: 1450 1617 1 Good Eats 
+-INN: 1493 1619 1 Sweet Dreams 
+-POINTOFINTEREST: 1608 1622 1 East Side Park 
++LANDMARK: 1323 1624 1 Lord British's Castle 
+-BRIDGE: 1520 1628 1 Virtue's Pass 
+-GATE: 1421 1633 1 Poor Gate 
++TOWN: 1546 1634 1 Britain 
+-GATE: 1477 1638 1 The Main Gate 
++DUNGEON: 1492 1641 1 sewer entrance 
+-JEWELER: 1655 1642 1 A Girl's Best Friend 
+-ARMS: 1437 1647 1 Heavy Metal Armorer 
+-TINKERSGUILD: 1422 1654 1 Tinker's Guild 
+-MAGE: 1590 1654 1 Incantations & Enchantments 
++BODYOFWATER: 1596 1656 3 Gravewater Lake 
+-STABLE: 1385 1658 1 The Stables 
+-REAGENTS: 1498 1659 1 Ethereal Goods 
+-TAILOR: 1547 1659 1 The Right Fit 
+-ROGUESGUILD: 1442 1662 1 Artists' Guild 
+-GUILD: 1628 1664 1 Counselor's Guild 
+-PROVISIONER: 1469 1668 1 Britain's Premier Provisioners and Fish Shoppe 
++TERRAIN: 2128 1668 3 Dry Highlands 
+-BRIDGE: 1521 1673 1 Cypress Bridge 
+-JEWELER: 1451 1679 1 Premier Gems 
+-POINTOFINTEREST: 1541 1685 1 Senator Robin's House and Office 
+-TAILOR: 1467 1686 1 The Lord's Clothiers 
+-BANK: 1425 1690 1 The First Bank of Britain 
+-TAVERN: 1498 1691 1 The Blue Boar 
+-ARMS: 1637 1693 1 Artistic Armour 
+-BRIDGE: 1512 1705 1 River's Gate Bridge 
+-PROVISIONER: 1602 1712 1 Profuse Provisions 
+-LIBRARY: 1494 1715 1 The First Library of Britain 
+-TAVERN: 1427 1716 1 The Cat's Lair 
+-BUTCHER: 1449 1723 1 The Cleaver 
+-WARRIORSGUILD: 1341 1733 1 The Warriors' Guild 
+-CUSTOMS: 1476 1745 1 Customs 
+-BRIDGE: 1383 1746 1 Gung Farmer's Bridge 
+-SHIPWRIGHT: 1416 1754 1 The Oaken Oar 
+-STABLE: 1296 1759 1 Sosarian Steeds 
+-POINTOFINTEREST: 1619 1760 1 The Watch Tower 
+-DOCKS: 1470 1765 1 Britain Docks 
+-TAVERN: 1547 1768 1 The Unicorn's Horn 
++POINTOFINTEREST: 1884 1773 3 Abandoned Explorer's Camp 
+-BLACKSMITHSGUILD: 1348 1778 1 Britain's Blacksmith Guild 
++RUINS: 1825 1799 3 Forgotten Pyramid 
+-EXIT: 5456 1863 1 Covetous 
++MOONGATE: 1336 1997 1 Britain Moongate 
++MOONGATE: 645 2068 1 Skara Brae Moongate 
++LANDMARK: 1958 2068 1 to Lost Lands 
+-BLACKSMITH: 2637 2075 1 Cutlass Smithing 
+-POINTOFINTEREST: 2667 2087 1 Buccaneer's Bath 
+-INN: 2715 2098 1 The Peg Leg Inn 
+-CARPENTER: 2627 2100 1 Violente Woodworks 
++TOWN: 2720 2110 1 Buccaneer's Den 
+-STABLE: 571 2119 1 Beasts of Burden 
+-GUILD: 610 2128 1 Counselor's Guild 
+-HEALER: 2709 2130 1 Healer of Buccaneer's Den 
++TELEPORTER: 2728 2133 1 gate to mainland 
++MOONGATE: 3564 2140 1 Magincia Moongate [damaged/broken] 
+-MAGE: 659 2141 1 Mystic Treasures 
+-ARCHERSGUILD: 554 2145 1 Rangers' Guild 
+-BANK: 587 2146 1 Bank of Skara Brae 
+-DOCKS: 2752 2155 1 Buccaneer's Den Docks 
+-MARKET: 611 2157 1 Farmer's Market 
+-CARPENTER: 628 2160 1 Builder's Delight 
+-ARMS: 652 2160 1 Gore Galore 
+-ARMS: 586 2170 1 More Than Just Mail 
+-INN: 554 2178 1 The Shattered Skull 
+-TANNER: 2707 2178 1 Buccaneer's Den Leatherworks 
+-MAGE: 602 2180 1 Mages' Menagerie 
+-TAILOR: 650 2180 1 Shear Pleasure 
+-BUTCHER: 582 2186 1 Bountiful Meats 
+-BANK: 2731 2192 1 A Place Fer Yer Stuff 
+-BLACKSMITH: 630 2194 1 On Guard Armoury 
+-THIEVESGUILD: 2659 2194 1 Pirate's Den 
++TOWN: 3735 2200 1 Magincia 
+-BOWYER: 590 2205 1 Bloody Bowman 
+-POINTOFINTEREST: 565 2213 1 Skara Brae Town Hall 
++SCENIC: 1146 2215 1 Hedge Maze 
+-HEALER: 620 2218 1 Healer of Skara Brae 
+-PROVISIONER: 578 2227 1 Sundry Supplies 
+-DOCKS: 656 2235 1 Skara Brae Docks 
+-TAVERN: 2680 2238 1 The Pirate's Plunder 
+-INN: 595 2248 1 The Falconer's Inn 
+-PROVISIONER: 2735 2254 1 Pirate's Provisioners 
+-POINTOFINTEREST: 3796 2259 1 Magincia Parliment 
++TOWN: 595 2263 1 Skara Brae 
+-SHIPWRIGHT: 592 2277 1 Superior Ships 
+-DOCKS: 3674 2293 1 Magincia Docks 
++DUNGEON: 5203 2328 1 Ice 
++TERRAIN: 5382 2343 1 Kos Heb 
++TERRAIN: 5954 2363 1 Kos Heb 
++LANDMARK: 5671 2391 1 lighthouse passage 
++BODYOFWATER: 5789 2430 1 Sok' Gah 
++SHRINE: 1595 2490 1 Shrine of Spirituality 
++MARBLEPATIO: 3599 2491 1 Companion's Hall 
+-OTHER: 3739 2563 1 Farm 
+-POINTOFINTEREST: 3746 2576 1 Archer Targets 
+-POINTOFINTEREST: 3732 2583 1 Training Dummies 
++RUINS: 3595 2585 1 Uzeraan's Mansion 
+-BOWYER: 3745 2585 1 Bowyers 
+-OTHER: 3708 2588 1 Farm 
++TERRAIN: 5543 2618 1 oasis 
++RUINS: 5767 2618 1 Ophidian Temple 
++DUNGEON: 1176 2635 1 Destard 
+-OTHER: 3731 2635 1 Farm 
+-ARMS: 1895 2653 1 Shining Path Armory 
++GRAVEYARD: 3404 2653 1 graveyard 
++BODYOFWATER: 5937 2660 1 Sea of Harmony 
+-DOCKS: 3655 2665 1 Haven Docks 
+-OTHER: 1947 2677 1 Mess Hall 
++MOONGATE: 3449 2677 1 Haven Moongate 
++SHRINE: 3359 2679 1 Ank of Sacrifice 
+-TINKERSGUILD: 1848 2680 1 Tinker's Guild 
+-BANK: 1897 2684 1 Trinsic Royal Bank 
+-POINTOFINTEREST: 1938 2688 1 Barracks 
+-POINTOFINTEREST: 1962 2691 1 Barracks 
+-WARRIORSGUILD: 3740 2692 1 Rangers Cabin 
++POINT: 5974 2694 1 Serpent Pillar (sueacron) 
+-POINTOFINTEREST: 1972 2698 1 Training Ground 
+-MAGE: 1843 2711 1 Encyclopedia Magicka 
+-POINTOFINTEREST: 1937 2711 1 Barracks 
+-POINTOFINTEREST: 1895 2719 1 Trinsic Meeting Hall 
+-LIBRARY: 2003 2726 1 Paladin's Library 
+-INN: 1844 2735 1 The Traveler's Inn 
+-STABLE: 1822 2739 1 Trinsic Stablery 
+-WARRIORSGUILD: 1939 2739 1 The Brotherhood of Trinsic 
++TERRAIN: 5604 2742 1 Y'Nah Teb 
+-WARRIORSGUILD: 2019 2748 1 Trinsic Training Hall 
++ISLAND: 2122 2755 1 Barrier Isle 
++POINT: 5266 2757 1 Serpent Pillar (sueacron) 
+-POINTOFINTEREST: 1893 2763 1 park 
++TOWN: 1879 2766 1 Trinsic 
+-POINTOFINTEREST: 1855 2769 1 Jail 
+-BLACKSMITH: 1937 2771 1 Honorable Arms 
+-GATE: 1831 2779 1 West Trinsic Gate 
+-PROVISIONER: 1850 2796 1 Britannia Provisions 
+-TAVERN: 1935 2796 1 The Keg and Anchor 
+-BRIDGE: 2083 2796 1 East Trinsic Bridge 
+-INN: 2033 2801 1 The Rusty Anchor 
+-BAKER: 1880 2802 1 Baked Delights 
+-HEALER: 1911 2805 1 Trinsic Healer 
+-STABLE: 2010 2807 1 First Trinsic Stablery 
+-JEWELER: 1895 2809 1 The Pearl of Trinsic 
+-BANK: 1813 2825 1 Bank of Britannia: Trinsic Branch 
+-PROVISIONER: 1852 2831 1 Red's Curious Goods 
+-GUILD: 1893 2838 1 Counselor's Guild 
+-TAILOR: 1981 2838 1 Adventurer's Clothing 
+-SHIPWRIGHT: 2026 2845 1 Sons Of The Sea 
++BRIDGE: 1778 2848 1 bridge 
+-DOCKS: 2072 2856 1 Trinsic Docks 
+-TANNER: 1991 2867 1 Trinsic Fine Skins 
++BODYOFWATER: 5274 2883 1 J'Fer Sok 
+-BUTCHER: 1991 2887 1 The Trinsic Cut 
++POINT: 2986 2887 1 Serpent Pillar (doracron) 
++POINT: 1651 2890 1 Valley Tunnel 
++TERRAIN: 5139 2903 1 Cyclops Valley 
++DUNGEON: 5757 2909 1 Fire 
+-GATE: 2003 2921 1 South Gate 
++BRIDGE: 1789 2923 1 bridge 
++TERRAIN: 5724 2923 1 Sak Teb 
++TERRAIN: 6028 2933 1 Terra Sanctum 
++MOONGATE: 1829 2949 1 Trinsic Moongate 
++TERRAIN: 5542 2999 1 Beggars Gorge 
++SCENIC: 1712 3005 1 waterfall 
++BODYOFWATER: 5902 3106 1 Shallow Sea 
++DUNGEON: 5426 3120 1 Terathan Keep 
+-BANK: 5669 3131 1 Ye Olde Loan and Savings 
++EXIT: 5126 3144 1 to Marble Building 
+-JEWELER: 5662 3150 1 Strange Rocks 
+-INN: 5775 3161 1 The Just Inn 
+-MAGE: 5731 3183 1 Tricks of the Trade 
++TELEPORTER: 5733 3190 1 portal to Moonglow (recsu) 
+-BAKER: 5746 3200 1 Nature's Best Baked Goods 
+-REAGENTS: 5714 3202 1 The Reagent Shop 
+-CARPENTER: 5691 3209 1 The Carpentry House 
+-HEALER: 5737 3222 1 The Healing Hand 
++TOWN: 5751 3231 1 Papua 
+-TINKER: 5726 3243 1 Tinker's Paradise 
+-DOCKS: 5839 3256 1 Papua dock 
+-PROVISIONER: 5737 3262 1 Adventure Outfitters 
++TERRAIN: 5265 3270 1 Damwin Thicket 
+-SHIPWRIGHT: 5805 3270 1 Pier 39 
+-TAILOR: 5754 3273 1 Papua Tailor 
++POINT: 425 3279 1 Serpent Pillar (doracron) 
+-BUTCHER: 5700 3279 1 The Southside Butchery 
+-STABLE: 5671 3287 1 Southside Stables 
+-ARMS: 5805 3300 1 The Revenge Shoppe 
++POINT: 1628 3318 1 Delucia Passage 
++POINT: 6075 3330 1 passage to Britain 
+-GUILD: 2948 3349 1 Counselor's Guild 
+-MAGE: 3002 3350 1 Serpent's Spells 
+-WARRIORSGUILD: 3031 3350 1 Serpent Warriors 
+-REAGENTS: 3013 3353 1 Britainian Herbs 
+-BAKER: 2975 3358 1 Plenty O' Dough 
+-BOWYER: 3054 3369 1 Silver Serpent Bows 
+-PROVISIONER: 3008 3389 1 Supplies 
++BODYOFWATER: 5360 3396 1 The Ru 
+-WARRIORSGUILD: 3058 3400 1 The Warriors' Guild 
++DUNGEON: 2922 3402 1 Fire 
+-INN: 2967 3408 1 The Broken Arrow Inn 
+-BLACKSMITH: 3007 3408 1 Blacksmith 
+-DOCKS: 2940 3410 1 North Docks 
+-TAVERN: 2972 3425 1 The Dog and Lion Pub 
+-HEALER: 2997 3428 1 Serpent's Hold Healer 
+-ARMS: 3018 3433 1 Serpent's Arms 
++TERRAIN: 5978 3447 1 Hoppers Bog 
+-TAVERN: 3012 3457 1 Fisherman's Brew 
+-STABLE: 3036 3464 1 Serpent's Hold Stablery 
+-DOCKS: 3001 3466 1 South Dock 
++BODYOFWATER: 5804 3468 1 The Gentle River 
+-BANK: 2880 3472 1 Serpent's Hold Bank 
+-BUTCHER: 2912 3485 1 Serpent Hold Meats 
++TOWN: 3025 3498 1 Serpent's Hold 
+-TINKER: 2940 3500 1 Tinker of the Isle 
+-TAILOR: 2881 3503 1 Silver Serpent Tailors 
++TERRAIN: 5470 3515 1 Serpents Cousins 
+-STABLE: 2905 3517 1 Serpents Hold Stablery 
++SHRINE: 1723 3527 1 Honor 
++TELEPORTER: 2494 3576 1 island temple portal 
++RUINS: 5211 3611 1 Orc Fort 
++RUINS: 5219 3645 1 City of the Dead 
++GRAVEYARD: 5696 3660 1 cemetery passage 
++POINT: 5138 3665 1 Delucia Passage 
++TOWN: 1359 3671 1 Jhelom 
++POINT: 6084 3674 1 passage to North Mines 
+-DOCKS: 1125 3687 1 Jhelom Docks 
+-GATE: 1475 3690 1 City Gate 
+-DOCKS: 1504 3693 1 Jhelom Docks 
++SHRINE: 4274 3697 1 Shrine of Humility 
+-WEAPONSGUILD: 1362 3700 1 Brothers In Arms 
+-GUILD: 1418 3703 1 Counselor's Guild 
+-BLACKSMITH: 1395 3705 1 First Defense 
+-ARMS: 1441 3719 1 Second Skin 
++GRAVEYARD: 1283 3731 1 Jhelom Cemetery 
+-BAKER: 1364 3732 1 Baker's Dozen 
++BODYOFWATER: 5260 3737 1 Cibilo Creek 
+-POINTOFINTEREST: 1397 3744 1 The Dueling Pit 
+-SHIPWRIGHT: 1452 3747 1 Sailor's Keeper 
+-FISHERMANSGUILD: 1437 3750 1 Ocean's Treasure 
+-ARMS: 1359 3763 1 Deadly Intentions 
++BODYOFWATER: 5838 3766 1 The Gentle River 
+-TAVERN: 1452 3770 1 The Horse's Head 
+-LIBRARY: 1387 3771 1 Jhelom Library 
++MOONGATE: 1500 3772 1 Jhelom Moongate 
+-BANK: 1317 3773 1 Jhelom Bank and Jeweler 
+-HEALER: 1416 3779 1 Jhelom Healer 
+-TAILOR: 1359 3781 1 Adventurer's Needle 
+-PROVISIONER: 1444 3794 1 Needful Things 
+-TINKER: 1404 3805 1 Gadgets and Things 
++DUNGEON: 4722 3814 1 Hythloth 
+-INN: 1360 3815 1 The Morning Star Inn 
+-CARPENTER: 1435 3820 1 From Tree to Yew 
+-MARKET: 1392 3824 1 Farmer's Market 
++TELEPORTER: 1414 3829 1 teleporters 
++BODYOFWATER: 5457 3831 1 The Ru 
+-ARMS: 1456 3850 1 Jhelom Armory 
+-BLACKSMITH: 1419 3859 1 Warrior's Bounty 
+-ARMS: 1475 3865 1 Call to Arms 
+-GATE: 1370 3868 1 City Gate 
+-ARMOURERSGUILD: 1437 3884 1 Hand of Death 
+-DOCKS: 1372 3908 1 Jhelom Docks 
++SHRINE: 2491 3933 1 Shrine of Valor 
+-POINTOFINTEREST: 5265 3939 1 Watch Tower and Keep 
+-GATE: 5313 3970 1 Watch Gates 
+-MAGE: 1424 3975 1 Jhelom Mage 
+-BANK: 5275 3977 1 Ye Olde Eleventh Bank 
++TOWN: 5227 3978 1 Delucia 
+-MAGE: 5296 3978 1 Hut of Magics 
+-JEWELER: 1447 3981 1 The Pearl of Jhelom 
+-DOCKS: 1512 3989 1 Jhelom Docks 
+-HEALER: 5191 3989 1 a Healer 
+-BLACKSMITH: 5225 4000 1 Zoot's Hammer 
+-TAILOR: 1455 4006 1 Jhelom's Fine Tailoring 
+-STABLE: 5297 4007 1 Delucia Stable 
+-PROVISIONER: 5219 4012 1 The Supply Depot 
+-THEATER: 1424 4016 1 Performing Arts Centre 
+-TAILOR: 5234 4025 1 Delucia Tailor 
+-BUTCHER: 1457 4028 1 Finest Cuts 
++BODYOFWATER: 5771 4050 1 Tortoise Lagoon 
+-INN: 5197 4060 1 The Barely Inn 
++POINT: 5150 4063 1 Delucia Passage 
++TELEPORTER: 5905 4069 1 portal to island temple 
++POINTOFINTEREST: 396 7 3 Gary's Room 
+-POINT: 365 13 3 Treasure Room [poison trap] 
+-POINT: 354 14 3 locks behind you 
+-TELEPORTER: 6236 15 1 to previous area 
+-STAIRS: 6319 20 1 Ladder A 
++POINT: 103 21 3 fire beetles 
+-EXIT: 6173 21 1 Sanctuary 
+-STAIRS: 6356 32 1 Ladder B 
++POINT: 6221 37 1 Szavetra 
+-POINTOFINTEREST: 36 38 5 Guardian Statues 
+-POINT: 6276 40 1 Hole C 
+-TELEPORTER: 6243 41 1 debris path 
+-POINT: 6327 46 1 spike deathtraps 
++MOONGATE: 495 48 3 exit gate 
+-EXIT: 6376 51 1 Sanctuary Rear Exit [out only] 
+-POINTOFINTEREST: 5822 52 1 mage tower 
+-TELEPORTER: 6253 55 1 debris path 
+-TELEPORTER: 6244 58 1 debris path 
+-TELEPORTER: 6180 59 1 debris path 
+-POINTOFINTEREST: 323 63 3 lever puzzle 
+-STAIRS: 6316 63 1 Ladder D 
+-EXIT: 1788 66 2 Meer Catacombs 
++POINT: 2472 66 1 mining cave 
+-POINT: 6251 69 1 Hole E 
+-POINT: 6523 71 1 landing point 
+-POINT: 6576 72 1 landing point 
+-POINT: 6165 73 1 Hole A 
+-EXIT: 6752 73 1 Lycaeum Basement 
+-EXIT: 6471 75 1 snake pit exit 
+-POINT: 6476 75 1 Snake Pit 
+-POINT: 6568 77 1 down 
+-POINT: 6368 79 1 spike deathtrap 
++POINT: 6511 79 1 a crystal of prismatic amber 
++POINT: 6174 81 1 Moug-Guur 
++POINT: 6543 84 1 crystal daemons 
+-POINTOFINTEREST: 6510 86 1 energy squiggle puzzle 
+-TELEPORTER: 6261 87 1 debris path 
+-POINT: 6503 87 1 landing point 
++POINT: 6577 90 1 crystal hydras and sea serpents 
+-POINTOFINTEREST: 6765 90 1 Book of Truth 
+-POINT: 6569 91 1 damaging water spray 
++POINT: 946 92 5 flight path 
++POINT: 2441 94 1 mining cave 
+-POINT: 6476 94 1 to snake pit 
++POINT: 469 95 3 lamp post room 
+-POINT: 6262 95 1 camp entry 
+-POINT: 946 96 5 flight path 
+-TELEPORTER: 6176 96 1 debris path 
+-EXIT: 6256 97 1 camp exit 
+-EXIT: 6260 97 1 camp exit 
+-EXIT: 6263 97 1 camp exit 
+-EXIT: 6269 97 1 camp exit 
+-EXIT: 6273 97 1 camp exit 
+-POINT: 6469 97 1 down 
+-SCENIC: 35 99 5 Main Chamber 
+-POINT: 52 99 5 hidden door 
+-POINT: 946 99 5 flight path 
++POINT: 946 102 5 flight path 
++POINT: 6256 102 1 Tiana the Guard 
++POINT: 6277 104 1 Dallid the Cook 
+-POINT: 6554 105 1 down 
+-POINT: 6211 106 1 Hole B 
++POINT: 6255 107 1 Elder Onallan the Wise 
+-POINT: 6582 109 1 down 
++POINT: 6257 110 1 Koole the Arcanist 
++POINT: 6243 111 1 Lorekeeper Rollarn the Keeper of Tradition 
++TERRAIN: 926 114 4 Winter Spur 
++POINT: 6285 114 1 Beotham the Bowcrafter 
+-POINTOFINTEREST: 1855 115 2 Exodus Generator 
+-POINT: 6555 116 1 landing point 
++POINT: 6282 117 1 Danoel the Metal Weaver 
++SCENIC: 2156 121 3 fountain 
++POINT: 6565 121 1 crystal vortexes and ice elementals 
++POINT: 6281 122 1 Tallinin the Cloth Weaver 
+-EXIT: 4 124 3 Yomotsu Mines 
++POINT: 6521 124 1 Shimmering Effusion 
+-STAIRS: 6375 125 1 Ladder C 
++POINT: 6251 126 1 Lorekeeper Oolua the Keeper of Tradition 
+-POINT: 6258 126 1 Yellienir the Bark Weaver 
++POINT: 6266 127 1 Elder Brae the Wise 
+-POINT: 6159 130 1 Hole D 
++POINT: 6274 130 1 Canir the Thaumaturgist 
++POINT: 6379 130 1 Chiikkaha the Toothed 
+-POINT: 381 131 3 Doom 
+-TELEPORTER: 6188 131 1 debris path 
+-EXIT: 6502 137 1 exit 
+-GRAVEYARD: 6190 140 1 graveyard 
+-POINT: 6326 140 1 spike deathtraps 
+-POINT: 6552 142 1 landing point 
++POINT: 1614 143 3 Pouch [Secret Location 1] 
+-STAIRS: 6325 143 1 Ladder E? (currently not working) 
+-POINT: 6351 143 1 Landing Point E 
+-POINTOFINTEREST: 5757 144 1 white wyrm nest 
+-POINT: 6328 144 1 spike deathtrap 
+-SCENIC: 399 156 5 Grand Hall 
+-POINTOFINTEREST: 336 157 5 Stygian Dragon Lair 
+-POINT: 6167 157 1 arrow trap 
+-SCENIC: 143 158 5 Hidden Chamber 
++MOONGATE: 363 158 5 Stygian Dragon Entrance 
++POINT: 925 159 4 tunnel 
++POINT: 6539 159 1 crystal lattice seekers and wisps 
++POINT: 6578 160 1 to gypsy camp 
+-POINT: 6169 161 1 arrow trap 
+-POINT: 6159 166 1 arrow trap 
++POINT: 6510 169 1 unfrozen mummies and protectors 
++POINT: 1554 172 3 Secret Location 2 
+-MOONGATE: 6537 175 1 to buried chamber 
+-TELEPORTER: 6176 176 1 to next area 
++POINT: 6577 176 1 back to dungeon 
++POINT: 2427 177 1 mining cave 
+-POINTOFINTEREST: 6589 178 1 enhanced arcane circle 
+-POINTOFINTEREST: 6535 180 1 giant crystal 
++POINT: 6575 181 1 Ramon the Vagabond 
++POINT: 929 182 4 tunnel 
+-MOONGATE: 6515 184 1 back to dungeon 
++HEALER: 6583 184 1 healer 
++POINT: 6575 186 1 Torrance the Iron Worker 
+-GEM: 951 187 5 Crimson Veins 
+-POINTOFINTEREST: 5443 187 1 mage tower 
+-EXIT: 6471 188 1 Prism of Light 
++POINT: 424 189 3 Bones [Secret Location 8] 
++LANDMARK: 910 192 3 Orc Camp 
++POINT: 914 192 3 Pouch [Secret Location 3] 
+-EXIT: 6650 192 1 Empath Abbey Catacombs 
++POINT: 425 196 3 Victoria the Necromancer 
++POINT: 3921 202 1 ice cave 
++POINT: 442 204 3 Bone Daemon 
+-EXIT: 34 237 5 Tomb of Kings 
++POINT: 417 246 3 Bell of the Dead 
++RUINS: 813 251 4 Linda 
+-TELEPORTER: 408 254 3 teleporter to The Gauntlet 
++POINT: 1991 263 1 mining cave 
+-GEM: 875 276 5 Dragon's Lair Entrance 
++TERRAIN: 1185 286 4 Ozmand's Pillar 
++POINT: 4044 314 1 mining cave 
+-TELEPORTER: 428 321 3 teleporter to shore 
++POINT: 1941 323 1 mining cave 
++POINT: 2176 324 3 Pouch [Secret Location 2] 
+-MOONGATE: 433 325 3 exit gate 
+-EXIT: 6303 328 1 Palace of Paroxymous 
+-POINT: 6224 335 1 landing point 
+-EXIT: 64 337 3 Fan Dancer Dojo 
+-TELEPORTER: 80 338 5 Telepoter B 
++DOCKS: 372 338 4 docks 
+-EXIT: 6984 338 1 Heartwood 
+-TELEPORTER: 52 343 5 Teleporter B 
++SHRINE: 80 346 5 ankh 
+-STAIRS: 65 352 3 down 
+-POINT: 6237 352 1 acid 
+-TELEPORTER: 79 353 5 Teleporter D 
++TOWN: 7035 353 1 Heartwood 
+-SCENIC: 6396 359 1 acid waterfall 
+-MOONGATE: 87 362 5 exit 
+-POINTOFINTEREST: 71 363 5 Stygian Dragon's Lair 
+-POINT: 6413 365 1 acid 
+-TELEPORTER: 40 366 5 Teleporter D 
+-TELEPORTER: 45 366 5 Teleporter C 
+-PROVISIONER: 494 367 3 Nix the Variety Dealer 
++POINT: 6518 370 1 Paroxymous' Island 
+-POINT: 433 371 3 hidden passage 
+-POINT: 6304 371 1 acid 
++POINT: 1919 374 1 mining cave 
++HEALER: 374 377 3 healer [costs gold] 
+-TELEPORTER: 79 378 5 Teleporter A 
+-GEM: 989 380 5 Abyssal Lair 
+-TELEPORTER: 52 389 5 Teleporter A 
+-TELEPORTER: 81 399 5 Teleporter C 
++TERRAIN: 651 402 4 Sho Toh 
++SHRINE: 1107 404 2 Gargoyle Shrine of the Principles 
+-POINT: 393 405 3 only ghosts may pass 
++RUINS: 464 406 4 Wolf 
+-TELEPORTER: 390 407 3 exit to The Gauntlet 
+-POINTOFINTEREST: 6417 408 1 stepping stones 
++LANDMARK: 1401 416 3 Brigand Camp 
++CHAMPIDOL: 976 423 5 Abyssal Infernal Champion Spawn 
+-TELEPORTER: 471 428 3 teleporter into chamber 
+-POINT: 359 429 3 only opens from inside 
+-POINTOFINTEREST: 422 430 3 The Gauntlet 
++POINT: 331 432 3 Room 5: Abyssmal Horrors 
++POINT: 1185 432 3 Secret Location 9 
+-TELEPORTER: 361 433 3 teleporter into chamber 
+-POINT: 473 433 3 only opens from inside 
++POINT: 492 433 3 Room 1: Darknight Creepers 
++POINT: 636 433 4 tunnel 
++POINT: 425 434 3 Room 6: Dark Fathers 
++CHAMPIDOL: 948 437 4 Champ "Serado the Awakened" 
++POINT: 4065 439 1 mining cave 
++POINT: 582 444 4 tunnel 
+-POINT: 6379 448 1 acid 
+-POINTOFINTEREST: 1076 451 3 Vault of Secrets 
+-MAGE: 908 452 3 Holy Mage Tower 
+-POINTOFINTEREST: 6389 454 1 stepping stones 
++POINT: 2604 455 1 mining cave 
++TERRAIN: 951 459 4 Valley of the Sleeping Dragon 
+-POINTOFINTEREST: 6288 461 1 daemon chamber 
+-SCENIC: 730 463 5 Gargish Ruins 
++POINT: 6294 471 1 Kodar the Lost Villager 
+-POINTOFINTEREST: 750 474 5 Chamber of Virtue 
+-TELEPORTER: 357 476 3 teleporter into chamber 
+-POINT: 361 477 3 only opens from inside 
+-POINT: 6321 477 1 damaging gasses 
++POINT: 6516 477 1 Paroxymous' Island 
+-POINTOFINTEREST: 6407 478 1 stepping stones 
+-GATE: 6518 492 1 iron gate 
+-TELEPORTER: 462 494 3 teleporter into chamber 
+-POINT: 469 495 3 only opens from inside 
++POINT: 635 497 4 tunnel 
+-STABLE: 1027 497 3 Proud Bridle 
+-POINT: 6331 497 1 acid [shortcut around daemons] 
++POINT: 2558 499 1 mining cave 
+-TELEPORTER: 403 502 3 teleporter into chamber 
+-POINT: 409 503 3 only opens from inside 
++POINT: 338 506 3 Room 4: Shadow Knights 
++POINT: 6511 506 1 cauldron 
++SHRINE: 1047 512 4 Shrine of Isamu 
+-POINT: 6308 512 1 damaging gasses 
++POINT: 475 515 3 Room 2: Flesh Renderers 
++POINT: 995 516 3 Gorrow the Mayor 
+-POINTOFINTEREST: 6502 519 1 stepping stones 
++TERRAIN: 545 520 4 Kitsune Woods 
+-SCENIC: 950 520 5 Cavern of the Discarded 
++POINT: 1326 523 3 Pouch [Secret Location 6] 
+-STAIRS: 60 524 3 up 
++POINT: 406 526 3 Room 3: Impalers 
+-TELEPORTER: 5868 527 1 to secret chamber 
++TERRAIN: 1195 529 4 Tsuki Garden 
++POINT: 76 545 3 succubus 
++POINT: 835 546 5 flight path 
++POINT: 951 546 3 Pouch [Secret Location 7] 
+-POINT: 835 551 5 flight path 
+-POINT: 835 556 5 flight path 
+-STAIRS: 103 557 3 down 
++SCENIC: 1322 559 1 Valentines' Park 
+-POINT: 835 561 5 flight path 
+-POINT: 835 566 5 flight path 
++DUNGEON: 1788 569 2 Terrort Zhelvesku [Rock Dungeon] 
+-POINT: 6396 571 1 acid 
+-POINT: 835 572 5 flight path 
++POINT: 513 576 5 Primeval Lich Champion Spawn 
+-POINTOFINTEREST: 6408 576 1 stepping stones 
+-POINT: 835 578 5 flight path 
++DUNGEON: 1040 580 2 Meer Catacombs 
+-GEM: 682 584 5 Passage of Tears 
+-POINT: 835 584 5 flight path 
+-POINTOFINTEREST: 934 590 3 tunnel through wall 
+-POINT: 835 591 5 flight path 
++POINTOFINTEREST: 408 594 4 Zen Maze 
++POINTOFINTEREST: 919 595 5 Sutek's Lab 
+-POINT: 835 597 5 flight path 
++RUINS: 141 598 4 John 
+-POINT: 835 603 5 flight path 
+-POINT: 835 609 5 flight path 
+-POINT: 788 612 5 flight path 
++POINT: 792 612 5 flight path 
+-POINT: 783 613 5 flight path 
+-POINT: 778 614 5 flight path 
++POINT: 835 614 5 flight path 
+-POINT: 773 616 5 flight path 
++POINT: 172 618 3 balron 
+-POINT: 769 619 5 flight path 
++LANDMARK: 2400 620 3 Brigand Camp 
+-POINT: 765 621 5 flight path 
++POINT: 829 621 5 flight path 
++POINT: 6282 621 1 Putrefier 
++POINT: 759 623 5 flight path 
+-POINT: 827 623 5 flight path 
+-POINT: 823 624 5 flight path 
+-POINT: 819 625 5 flight path 
+-TELEPORTER: 5704 625 1 to center of room 
++POINT: 815 627 5 flight path 
+-STAIRS: 5573 629 1 up 
++TERRAIN: 167 630 4 Field of Echoes 
+-STAIRS: 5572 633 1 down 
++RUINS: 892 646 4 Owen 
++LANDMARK: 1084 651 2 Blackthorn's Castle 
++POINT: 686 658 5 flight path 
++POINT: 172 661 3 oni 
+-TELEPORTER: 5699 662 1 to main dungeon 
+-POINT: 686 663 5 flight path 
+-POINT: 686 667 5 flight path 
+-POINT: 686 671 5 flight path 
+-POINT: 686 676 5 flight path 
+-POINT: 686 680 5 flight path 
++TERRAIN: 1163 683 4 Mount Sho 
+-POINT: 686 684 5 flight path 
++POINT: 102 688 3 succubi 
++POINT: 686 689 5 flight path 
+-STAIRS: 73 691 3 up 
++LANDMARK: 1205 700 3 Orc Camp 
++SHRINE: 295 711 4 Shrine of Homare 
++TERRAIN: 821 735 4 Lightest Dark 
+-STAIRS: 165 743 2 ratmen's basement 
++MOONGATE: 821 755 5 Entrance to Medusa's Lair 
++POINT: 677 759 5 flight path 
+-POINT: 677 762 5 flight path 
++POINT: 677 764 5 flight path 
++LANDMARK: 1237 764 4 Belo Ondariva's Manor 
++DUNGEON: 2609 764 1 Solen Hive 
++DUNGEON: 1342 767 4 The Citadel (open crate) 
++POINT: 712 776 5 Coil 
++DUNGEON: 259 780 4 Yomotsu Mines 
+-GRAVEYARD: 5510 794 1 Grave of Gerold Tiggins 
+-GEM: 579 810 5 Enslaved Goblins 
++POINT: 2350 811 1 mining cave 
++POINT: 864 812 3 Pouch [Secret Location 4] 
++TERRAIN: 377 813 4 Lightning Watch 
+-STAIRS: 639 815 2 stairs to basement 
++DUNGEON: 1725 815 1 Solen Hive 
++BODYOFWATER: 1040 830 4 Lotus Lakes 
++POINT: 2334 830 1 mining cave 
+-GEM: 673 835 5 Skeletal Den 
++BODYOFWATER: 1688 840 2 Lenmir Anfinmotas 
+-POINT: 1071 847 5 pillar 
++POINT: 6511 847 1 Tangle 
+-POINT: 6488 849 1 tree exit 
+-POINT: 1039 850 5 pillar 
++POINT: 1812 850 1 mining cave 
++TELEPORTER: 1578 851 2 sparkles 
++POINT: 6534 851 1 Abscess 
++POINT: 1180 860 5 Tyball's Shadow 
+-POINTOFINTEREST: 1056 863 5 Lair of Navery Night-Eyes 
+-EXIT: 6478 863 1 Blighted Grove 
++RUINS: 1214 864 4 Rondorin 
+-POINTOFINTEREST: 1180 866 5 Shrine of Truth 
+-TELEPORTER: 6588 867 1 tree exit 
+-TELEPORTER: 6472 868 1 tree entrance 
++POINT: 6501 875 1 The Frightened Dryad 
++POINT: 6502 875 1 basket 
++TELEPORTER: 613 876 1 Abbey Catacombs entrance (unusable) 
+-POINT: 1039 879 5 pillar 
++POINT: 6260 880 1 Lurg and Grobu 
+-POINT: 6584 880 1 choking gas area 
++TERRAIN: 1207 881 4 Hotaka Plains 
+-EXIT: 1078 882 5 exit 
++POINT: 6585 882 1 Saliva 
++POINT: 2539 884 1 mining cave 
+-MOONGATE: 1180 885 5 gate 
++POINT: 2572 887 1 mining cave 
+-POINT: 6574 889 1 tree entrance 
+-EXIT: 6311 892 1 Painted Caves 
++POINT: 6537 895 1 Thrasher 
++POINT: 2455 896 1 mining cave 
++TELEPORTER: 860 899 2 sparkles 
+-GEM: 592 903 5 Lava Caldera 
++POINT: 6512 907 1 Coil 
++TERRAIN: 1385 911 4 Mount Hakonu 
++POINT: 2383 914 1 mining cave 
+-MOONGATE: 773 927 5 exit 
+-POINTOFINTEREST: 807 928 5 Medusa's Lair 
++SHRINE: 846 928 5 ankh 
++POINTOFINTEREST: 541 942 4 Inu the Crone's House 
++TERRAIN: 663 944 4 The Wastes 
++POINT: 6501 947 1 Melisande's Corrupted Roots 
+-EXIT: 6523 947 1 exit 
+-TELEPORTER: 1141 952 5 teleporter 
++POINT: 4311 955 1 Darius the Wise 
+-POINTOFINTEREST: 1122 957 5 Font of Fortune 
++LANDMARK: 841 964 2 dam 
++POINT: 1150 964 5 Neville Brightwhistle 
++DUNGEON: 1733 967 3 The Labyrinth 
++TELEPORTER: 4322 968 1 teleporter to Basement 
++MOONGATE: 1775 970 3 gate to mainland 
+-POINT: 1081 974 5 Entrance to Navery's Lair 
++POINT: 1015 976 5 Vernix 
+-POINT: 1044 976 5 Flint's Logbook 
++POINT: 1189 989 5 Barreraak 
+-POINTOFINTEREST: 1059 991 5 Maze of Death 
++TELEPORTER: 535 992 1 Heartwood Entrance 
++POINT: 529 993 1 Winn the Elven Emissary 
++POINTOFINTEREST: 197 994 4 Lizardman Village 
++POINT: 1006 994 3 Secret Location 7 
++TERRAIN: 1740 994 1 Serpent's Pass 
++MOONGATE: 1169 998 4 Isamu-Jima Gate 
++POINT: 1014 1000 5 Xenrr 
+-SCENIC: 1203 1002 5 Grey Goblin Encampment 
+-SCENIC: 1036 1005 5 Green Goblin Encampment 
+-POINT: 1044 1017 5 Barrel of Barley 
++POINT: 1114 1024 5 flight path 
++POINT: 1068 1027 5 Puzzle Box 
+-POINT: 1114 1028 5 flight path 
++POINT: 1824 1029 1 mining cave 
+-POINT: 1114 1033 5 flight path 
++POINT: 1114 1037 5 flight path 
++POINT: 1204 1041 5 Jaacar 
+-TELEPORTER: 1043 1048 5 teleporter 
+-POINTOFINTEREST: 1003 1049 5 hidden chamber 
+-POINT: 1013 1049 5 magic vines 
+-SCENIC: 1243 1053 5 The Grand Staircase [Destroyed] 
++TERRAIN: 711 1055 4 Phoenix Mountains 
++POINT: 1070 1055 5 compass 
+-POINT: 1073 1055 5 rolled map [doubleclick to use] 
+-POINTOFINTEREST: 1059 1061 5 Maze of Death 
++POINT: 1019 1062 3 Secret Location 3 
++POINT: 984 1065 5 Reward Box 
++TERRAIN: 1162 1066 4 Storm Point 
+-POINT: 1114 1068 5 Goblin Traps 
+-TELEPORTER: 1012 1070 5 teleporter 
+-GRAVEYARD: 1218 1074 5 crypt 
++RUINS: 222 1079 4 Helen 
++RUINS: 1121 1082 4 Gerry 
+-POINT: 1056 1086 5 Goblin Traps 
+-POINTOFINTEREST: 985 1096 5 Experimental Chamber 
++DUNGEON: 3784 1098 1 Prism of Light 
++POINT: 1064 1099 5 flight path 
++POINT: 1151 1100 5 flight path 
+-POINT: 1063 1101 5 flight path 
+-POINT: 1060 1103 5 flight path 
++POINT: 1052 1104 5 flight path 
+-POINT: 1056 1104 5 flight path 
+-POINT: 1151 1104 5 flight path 
++POINT: 3791 1104 1 Lefty the Ticket Seller 
+-POINT: 1151 1107 5 flight path 
+-POINT: 1151 1110 5 flight path 
+-TELEPORTER: 1008 1111 5 teleporter 
++POINT: 1151 1113 5 flight path 
++POINT: 1312 1114 3 Pouch [Secret Location 9] 
+-POINT: 995 1115 5 Experiment Guidebook 
++SHRINE: 1188 1116 5 ankh 
+-POINT: 1007 1119 5 hidden door 
+-POINT: 982 1123 5 Hitching Post [Stable] 
+-MOONGATE: 1187 1126 5 gate 
++LANDMARK: 2363 1126 3 Necromancer's Arena 
+-TELEPORTER: 1008 1128 5 teleporter 
++POINT: 1089 1128 5 Gretchen the Alchemist 
++POINT: 1104 1128 5 Elder Dugan the Prospector 
+-SCENIC: 1116 1130 5 Ariel Haven [Human Encampment] 
++POINT: 1121 1132 5 Fiddling Tobin the Tinkerer 
++POINT: 1135 1132 5 Quartermaster Flint 
+-TELEPORTER: 1011 1145 5 teleporter 
++POINT: 1110 1150 5 Puzzle Room Key [doubleclick for copy] 
+-TELEPORTER: 1239 1152 5 teleporter 
+-POINT: 1109 1153 5 book 
++POINT: 1719 1157 3 crystal (doubleclick to teleport to central island) 
++SHRINE: 718 1159 4 Shrine of Makoto 
++POINT: 1061 1161 3 Secret Location 4 
++POINT: 1128 1165 5 Garamon 
+-POINT: 1140 1165 5 hidden door 
++POINT: 2134 1166 2 Gnaw 
++POINTOFINTEREST: 636 1167 4 Saké Fountain 
+-EXIT: 405 1169 3 Ninja New Player Area [not in use] 
++POINT: 1097 1170 5 Puzzle Room 
+-TELEPORTER: 1187 1173 5 teleport maze D 
+-TELEPORTER: 1187 1175 5 teleport maze D 
+-TELEPORTER: 1184 1177 5 teleport maze C 
+-TELEPORTER: 1186 1177 5 from C / teleport maze E 
++POINT: 1197 1177 5 entire room is flight area 
++POINT: 2149 1178 2 cave 
+-POINT: 1183 1179 5 from G 
+-TELEPORTER: 1185 1179 5 teleport maze G 
+-POINT: 1186 1179 5 from E 
+-TELEPORTER: 1183 1180 5 teleport maze B 
+-POINT: 1188 1180 5 from H 
+-POINT: 1204 1181 5 from R 
+-TELEPORTER: 1206 1181 5 teleport maze R 
+-TELEPORTER: 1183 1182 5 teleport maze B 
+-TELEPORTER: 1188 1182 5 teleport maze H 
+-TELEPORTER: 1184 1183 5 teleport maze F 
+-POINT: 1185 1183 5 from F 
+-POINT: 1190 1183 5 from I 
+-TELEPORTER: 1192 1183 5 teleport maze J 
+-POINT: 1194 1183 5 from J 
+-TELEPORTER: 1202 1183 5 teleport maze Q 
+-POINT: 1064 1184 5 magic vines 
+-TELEPORTER: 1190 1185 5 teleport maze I 
+-POINT: 1202 1185 5 from Q 
+-POINT: 1190 1186 5 from K 
+-TELEPORTER: 1192 1186 5 teleport maze K 
+-POINT: 1201 1186 5 from O 
+-TELEPORTER: 1183 1187 5 teleport maze A 
+-TELEPORTER: 1196 1187 5 teleport maze L 
+-TELEPORTER: 1198 1187 5 teleport maze L 
+-TELEPORTER: 1200 1187 5 teleport maze N 
++TERRAIN: 294 1189 4 Defiance Point 
+-TELEPORTER: 1183 1189 5 teleport maze A 
+-POINT: 1195 1189 5 from M 
+-TELEPORTER: 1197 1189 5 teleport maze M 
+-TELEPORTER: 1201 1189 5 teleport maze O 
+-POINT: 1200 1190 5 from N 
+-POINT: 1201 1190 5 from P 
+-TELEPORTER: 1203 1190 5 teleport maze P 
++SCENIC: 6560 1195 1 Dark Knight Arena 
++POINTOFINTEREST: 6614 1195 1 Dark Knight Waiting Room 
+-POINTOFINTEREST: 1068 1196 5 hidden chamber 
++POINT: 760 1200 4 Ansella Gryen 
++MOONGATE: 802 1204 4 Makoto-Jima Gate 
++MOONGATE: 3524 1205 1 Moongate 
++SHRINE: 1122 1206 5 Stone Memorial 
++POINT: 2157 1206 2 Lady Lissith 
++POINT: 2131 1208 2 Guile 
+-INN: 683 1210 4 Miyabi Inn 
++POINT: 2177 1210 2 Lady Sabrix 
+-EXIT: 1129 1213 5 The Great Stygian Abyss 
+-BRASS: 735 1215 4 Suteki Na Craftworks 
+-TAVERN: 694 1220 4 Saké Saka Tavern 
+-HEALER: 782 1220 4 Satori Healing Garden 
++POINT: 2225 1220 2 Swoop 
++POINT: 2148 1223 2 Irk 
++POINT: 2176 1233 2 Spite 
++POINTOFINTEREST: 2023 1237 3 tomb 
++POINT: 1074 1244 3 Secret Location 5 
+-BANK: 731 1251 4 Bank 
++POINT: 1265 1251 1 mining cave 
+-EXIT: 2187 1251 2 Twisted Weald 
++TOWN: 748 1252 4 Zento 
++POINT: 2170 1255 2 Statue of the Faie 
+-BLACKSMITH: 776 1256 4 Mibu BlackSmith 
++CHAMPIDOL: 2210 1260 2 Champ "Twaulo of the Glade" 
+-LIBRARY: 681 1262 4 Rokuon Cultural Center and Shops 
+-BRASS: 704 1262 4 Koku Kitchens 
++POINT: 3786 1263 1 Beluah the Scorned 
++POINT: 678 1277 4 Ihara Soko the Imperial Minister of Trade 
+-STABLE: 788 1278 4 Yume Stables 
+-PROVISIONER: 731 1283 4 Zento Provides 
+-MAGE: 690 1299 4 Sasara Magical Supplies and Remedies 
+-BOWYER: 782 1303 4 Kagome Bowyer 
+-BRASS: 753 1304 4 Iroha Armorer and Musha-Shugyo Dojo 
++POINT: 1214 1313 3 Secret Location 1 
++LANDMARK: 1255 1325 3 Orc Camp 
++POINT: 1244 1338 3 tunnel 
++MOONGATE: 1532 1340 2 Spirituality Moongate 
++DUNGEON: 2069 1372 3 Bedlam (doubleclick Iron Maiden) 
++POINT: 1268 1376 3 tunnel 
++POINT: 1268 1396 3 tunnel 
++POINT: 1199 1416 3 tunnel 
++POINT: 1237 1416 3 tunnel 
++TELEPORTER: 466 1422 2 ruddy rock [say "roclasmpy" to teleport to Shrine of Companionship] 
+-INN: 1055 1433 3 Hanse's Hostel 
++POINT: 1051 1434 3 Pouch [Secret Location 5] 
++DUNGEON: 731 1452 1 Solen Hive 
++POINT: 356 1460 1 mining cave 
++POINT: 2120 1460 3 tunnel 
++POINT: 1116 1461 3 tunnel 
++DUNGEON: 1450 1470 2 Twisted Weald 
++POINT: 2333 1501 3 Secret Location 8 
++POINT: 2108 1502 3 tunnel 
+-POINTOFINTEREST: 1515 1521 1 Volunteer Memorial [most shards] 
+-EXIT: 628 1526 2 Wisp Dungeon 
++POINT: 1201 1554 3 Secret Location 6 
++POINT: 1453 1554 1 Francis the Chapman 
++POINT: 1443 1558 1 Gabriel Piete the Renowned Minstrel 
++POINT: 996 1600 1 mining cave 
++POINT: 1318 1604 1 Pepta the Royal Tastetester 
++POINT: 1410 1608 1 Verity the Librarian 
+-STAIRS: 158 1612 3 up 
++POINT: 1367 1618 1 Regina the Noble 
++POINT: 105 1619 3 Bedlam Library 
++POINT: 1424 1619 1 Sarakki the Notary 
++POINT: 2037 1619 3 tunnel 
++CHAMPIDOL: 175 1629 3 Champ "Ilhenir the Stained" 
++DUNGEON: 588 1637 1 Blighted Grove 
++POINT: 112 1643 3 Red Death 
++DUNGEON: 770 1647 1 Sanctuary 
++POINT: 557 1658 1 Jamal the Fisherman 
++POINT: 1448 1665 1 Emilio the Tortured Artist 
+-STAIRS: 83 1673 3 down 
++POINT: 801 1682 1 Sanctuary Rear Exit [out only] 
++POINT: 1496 1683 1 Maribel the Waitress [wanders] 
+-EXIT: 121 1684 3 Bedlam 
++POINT: 772 1694 1 [cave sealed on most shards] 
++POINT: 1483 1700 1 Evan the Beggar 
++POINT: 178 1739 3 Bedlam Library 
+-POINTOFINTEREST: 1398 1739 1 Despise Invasion Memorial 
++POINT: 592 1745 1 Strongroot 
++POINT: 2065 1751 3 tunnel 
+-EXIT: 5655 1792 1 Solen Hive [Yew] 
+-POINT: 5757 1795 1 Solen Tunnel H 
+-EXIT: 5919 1796 1 Solen Hive [Minoc] 
+-POINTOFINTEREST: 5874 1800 1 Solen Nest 
+-POINTOFINTEREST: 5457 1813 1 Sudiva's lair 
+-POINTOFINTEREST: 5743 1814 1 Solen Nest 
++LANDMARK: 1598 1818 3 Orc Camp 
+-SCENIC: 5780 1831 1 Zoogi garden 
+-STAIRS: 5596 1841 1 down to Sudiva's lair 
+-TERRAIN: 5889 1842 1 sinkhole 
+-TERRAIN: 5708 1844 1 sinkhole 
+-POINT: 5853 1849 1 Solen Tunnel B 
+-POINT: 140 1859 3 Hidden Passage E 
+-EXIT: 5735 1861 1 Solen Hive [Green Thorn entrance/exit] 
+-POINT: 5772 1868 1 Solen Tunnel B 
+-POINT: 5872 1868 1 Solen Tunnel A 
+-POINTOFINTEREST: 5666 1869 1 Secret Solen Nest 
+-TELEPORTER: 123 1870 3 teleporter to first chamber 
+-POINT: 77 1871 3 Hidden Passage C  (use switch on west wall) 
+-POINT: 181 1873 3 spike deathtraps 
+-POINT: 156 1874 3 Hidden Passage E 
+-POINT: 71 1876 3 switch for door C 
+-STAIRS: 124 1877 3 Stairs E 
+-POINT: 5898 1878 1 Solen Tunnel A 
+-TELEPORTER: 85 1880 3 teleporter to first chamber 
+-POINT: 174 1880 3 trapdoor 
+-EXIT: 106 1881 3 The Citadel 
+-STAIRS: 83 1882 3 Stairs G 
++POINT: 90 1884 3 keyed table 
+-POINT: 71 1890 3 Hidden Passage A (use switch) 
++POINT: 345 1890 3 Rend 
+-POINT: 103 1891 3 Hidden Passage B 
+-POINT: 181 1892 3 spike deathtraps 
+-POINT: 5877 1892 1 Solen Tunnel C 
+-STAIRS: 175 1894 3 Stairs C 
+-POINT: 5914 1894 1 Solen Tunnel D 
+-POINT: 5728 1895 1 Solen Tunnel H 
+-POINT: 5748 1896 1 Solen Tunnel G 
++POINT: 5776 1898 1 Solen Matriarch 
+-POINT: 5659 1899 1 Solen Tunnel G 
+-STAIRS: 143 1901 3 Stairs A 
+-POINT: 123 1903 3 Hidden Passage C 
+-POINT: 5810 1906 1 Solen Tunnel C 
+-STAIRS: 115 1907 3 Stairs D 
+-POINT: 73 1909 3 Hidden Passage A 
+-SCENIC: 5831 1912 1 giant beetle pen 
+-POINT: 175 1914 3 Hidden Passage F 
+-TELEPORTER: 137 1916 3 teleporter to first chamber 
+-STAIRS: 91 1917 3 Stairs A 
+-POINT: 100 1918 3 Hidden Passage B 
+-STAIRS: 119 1918 3 Stairs D 
+-STAIRS: 162 1918 3 Stairs E 
+-TELEPORTER: 90 1919 3 teleporter to first chamber 
++POINT: 337 1919 3 Miasma 
++POINT: 142 1920 3 Black Order Master Thief 
+-STAIRS: 90 1921 3 Stairs B 
+-POINTOFINTEREST: 5802 1922 1 water vats 
+-TERRAIN: 5887 1922 1 sinkhole 
+-STAIRS: 162 1923 3 Stairs F 
+-STAIRS: 102 1925 3 Stairs C 
++CHAMPIDOL: 415 1925 3 Champ "Meraktus the Tormented" 
+-POINTOFINTEREST: 5670 1926 1 water purifier 
+-POINT: 123 1927 3 Hidden Passage D 
+-POINT: 135 1928 3 Hidden Passage D 
+-POINT: 5701 1930 1 Solen Tunnel E 
+-POINT: 5785 1930 1 Solen Tunnel E 
+-POINTOFINTEREST: 5914 1931 1 Solen Nest 
+-STAIRS: 181 1933 3 Stairs G 
+-POINTOFINTEREST: 5736 1938 1 Solen Nest 
++POINT: 138 1948 3 Black Order Grand Mage 
+-POINT: 144 1950 3 Hidden Passage F 
+-POINT: 182 1950 3 trapdoor landing point 
+-POINT: 5712 1953 1 Solen Tunnel F 
++POINT: 85 1954 3 Travesty's Inner Quarters 
+-POINT: 5658 1955 1 Solen Tunnel F 
+-EXIT: 115 1956 3 exit 
+-TELEPORTER: 146 1961 3 telepoter to entrance 
+-SCENIC: 5768 1961 1 dread spider nest 
+-STAIRS: 130 1971 3 Stairs F 
+-EXIT: 328 1972 3 The Labyrinth 
+-STAIRS: 159 1975 3 Stairs B 
++POINT: 170 1975 3 Black Order High Executioner 
+-POINT: 177 1975 3 spike deathtraps 
+-POINTOFINTEREST: 5477 1986 1 dread spider nest 
++POINT: 5790 1988 1 Ambituous Solen Queen 
+-SCENIC: 5838 1991 1 giant beetle pen 
+-POINT: 5815 2016 1 Solen Tunnel D 
+-EXIT: 5656 2019 1 Solen Hive [Trinsic] 
+-TERRAIN: 5784 2022 1 sinkhole 
+-EXIT: 5920 2022 1 Solen Hive [Serpent's Pass] 
++SCENIC: 6783 2175 1 Destroyed Moonglow 
++MDBOATS: 683 2236 1 ferry [say "I wish to cross"] 
++MDBOATS: 710 2236 1 ferry [say "I wish to cross"] 
++POINT: 3651 2517 1 Drelgor the Impaler Spawn 
++POINT: 1260 2652 1 mining cave 
++POINT: 1116 2663 1 mining cave 
++POINT: 1368 2730 1 Ricardo's Hideout 
++DUNGEON: 1691 2790 1 Solen Hive 
++POINT: 1500 2830 1 mining cave 
++POINT: 571 2880 5 flight path 
+-POINT: 568 2886 5 flight path 
++POINT: 565 2892 5 flight path 
++POINT: 1421 2896 1 mining cave 
++POINT: 1662 2937 1 Valley Tunnel 
++DUNGEON: 1711 2995 1 Painted Caves 
++DUNGEON: 5578 3018 1 Palace of Paroxymous 
++POINT: 5595 3021 1 Lucius the Adventurer 
++POINT: 5623 3038 1 Palace of Paroxymous Exit 
++SCENIC: 631 3040 5 Harbor Village 
++POINTOFINTEREST: 565 3063 5 Ter-hur Via Ante [Skyway Entrance] 
++POINTOFINTEREST: 1053 3063 5 Ter-hur Via Ante [Skyway Entrance] 
++POINT: 1021 3089 5 flight path 
+-POINT: 1020 3092 5 flight path 
++POINT: 1020 3095 5 flight path 
++POINT: 963 3131 5 flight path 
+-POINT: 968 3133 5 flight path 
+-POINT: 971 3135 5 flight path 
++POINT: 974 3138 5 flight path 
++POINT: 711 3160 5 flight path 
+-POINT: 709 3162 5 flight path 
++POINT: 707 3165 5 flight path 
++SCENIC: 4129 3168 1 Volcano 
++POINT: 4554 3172 1 mining cave 
++POINT: 577 3208 5 flight path 
+-POINT: 577 3210 5 flight path 
+-POINT: 575 3213 5 flight path 
+-POINT: 572 3216 5 flight path 
++POINT: 569 3219 5 flight path 
++POINT: 560 3230 5 flight path 
+-POINT: 560 3234 5 flight path 
+-POINT: 560 3238 5 flight path 
+-POINT: 560 3242 5 flight path 
++POINT: 560 3246 5 flight path 
++DUNGEON: 4194 3251 1 The Great Stygian Abyss 
++POINT: 4592 3303 1 mining cave 
++POINT: 645 3330 5 Silem the Fence 
++POINTOFINTEREST: 1053 3336 5 Ter-hur Via Ante [Skyway Entrance] 
+-MAGE: 823 3360 5 Mysterious Magics 
++LANDMARK: 750 3378 5 Royal Palace 
+-TANNER: 806 3388 5 Tanner 
++POINT: 802 3395 5 Laifem the Weaver 
++POINT: 660 3403 5 Axem the Curator 
++SCENIC: 626 3405 5 Refugee Camp 
+-BRASS: 660 3418 5 Museum of Wonders 
++POINT: 807 3425 5 Agralem the Bladeweaver 
++POINT: 799 3428 5 Aurvidlem the Artificer 
++POINT: 710 3429 5 Percolem the Hunter 
+-CARPENTER: 820 3429 5 Stonecrafter 
++POINT: 793 3434 5 Beninort the Artificer 
++POINT: 799 3434 5 Ansikart the Artificer 
+-POINTOFINTEREST: 716 3435 5 Open-Air Market 
++POINT: 816 3438 5 Aliabeth the Tinker 
++POINTOFINTEREST: 565 3450 5 Ter-hur Via Ante [Skyway Entrance] 
++POINTOFINTEREST: 702 3450 5 Ter-hur Via Ante [Skyway Entrance] 
++TOWN: 750 3450 5 Pri-lem Op [Royal City] 
++POINT: 771 3475 5 Thepem the Apprentice 
++POINT: 771 3477 5 Zosilem the Alchemist 
+-BRASS: 670 3479 5 The Great Library 
++POINT: 781 3481 5 Ortlem the Mystic 
++SCENIC: 885 3484 5 Refugee Camp 
++POINT: 836 3508 5 Exwegem the Noble 
+-BRASS: 702 3517 5 The Schoolyard 
++MOONGATE: 852 3527 5 Rel-por Ter Mur [Ter Mur Moongate] 
++SCENIC: 815 3560 5 Refugee Camp 
++SCENIC: 1112 3585 5 Crumbling Village 
++POINT: 4813 3636 1 mining cave 
++POINTOFINTEREST: 1032 3660 5 Ter-hur Via Ante [Skyway Entrance] 
++POINT: 4816 3662 1 mining cave 
++SCENIC: 1109 3733 5 Spider's Nest 
++POINT: 1279 3734 1 Skeleton of Szandor the Late Architect 
++POINTOFINTEREST: 702 3741 5 Ter-hur Via Ante [Skyway Entrance] 
++POINTOFINTEREST: 1032 3741 5 Ter-hur Via Ante [Skyway Entrance] 
++POINT: 1349 3755 1 Iosep the Exporter 
++POINT: 4766 3770 1 mining cave 
++POINTOFINTEREST: 996 3803 5 Shrine of Singularity 
++POINT: 4605 3823 1 mining cave 
++POINT: 1009 3826 5 flight path 
+-POINT: 1011 3829 5 flight path 
+-POINT: 1013 3832 5 flight path 
+-POINT: 1013 3835 5 flight path 
+-POINT: 1013 3839 5 flight path 
++SCENIC: 1094 3839 5 vanishing lake 
+-POINT: 1011 3843 5 flight path 
++POINT: 1009 3846 5 flight path 
++POINT: 946 3867 5 Farmer Nash 
++POINT: 1045 3867 5 Farmer Krill 
+-BRASS: 1090 3886 5 Lensmaker 
++SCENIC: 904 3890 5 lava pools 
++SCENIC: 1114 3890 5 lava pool 
+-BRASS: 944 3924 5 Caretaker 
++POINT: 1015 3936 5 Naxatilor the Seer 
++TOWN: 997 3937 5 Om-de Op [Holy City] 
++POINT: 1098 3953 5 Beh Lem and Valkadesh 
++LANDMARK: 997 3978 5 Hall of Knowledge 
+-BRASS: 915 4000 5 Snake Charmer 
++SCENIC: 1032 4013 5 lava pool
++DUNGEON: 1701 1638 3 Wreck of the Ararat
++POINTOFINTEREST: 4544 2298 1 Pirate Bounty Board
++POINTOFINTEREST: 4552 2299 1 Fishmonger
++POINTOFINTEREST: 4552 2302 1 Soulforge
++POINTOFINTEREST: 4569 2304 1 Dock Master
++POINTOFINTEREST: 4568 2326 1 Forge
++TOWN: 4550 2316 1 Sea Market
++BANK: 4551 2325 1 Bank
++BRASS: 4539 2320 1 General Store
++TAVERN: 4543 2302 1 Winds Tavern
++EXIT: 6105 80 1 secret exit 
++POINT: 5305 534 1 , 
++POINT: 5217 582 1 , 
++POINT: 5306 654 1 , 
++POINT: 5218 758 1 , 
++POINT: 5137 985 1 , 
++POINT: 4471 1177 1 drop 
++TERRAIN: 559 1484 5 Sakkhra Tribe 
++TERRAIN: 401 1587 5 Utali Tribe 
++POINT: 451 1696 5 turtle champ 
++TERRAIN: 647 1737 5 Barako Tribe 
++TERRAIN: 199 1780 5 Barrab Tribe 
++TERRAIN: 366 1853 5 Kurak Tribe 
++MOONGATE: 719 1863 5 moongate 
++POINT: 7043 1888 1 Turtle Champ 
++RUINS: 643 1896 5 ruins 
++TERRAIN: 687 2109 5 Jukari Tribe 
++EXIT: 543 2191 5 exit 
++SHRINE: 504 2192 5 ankh 
++CASTLE: 497 2193 5 Shadowguard 
+-SHIPWRIGHT: 4550 2329 1 Fish Market 
++TELEPORTER: 5972 2421 1 , 
++POINT: 1907 2688 1 drop 
++POINT: 4539 890 1 from town centre 
++TELEPORTER: 4540 898 1 to town centre 
++TELEPORTER: 4663 1134 1 to town centre 
++POINT: 4671 1135 1 from town centre 
++TELEPORTER: 4449 1115 1 to telescope (east) 
++TELEPORTER: 4449 1107 1 to mages (north) 
++POINT: 4300 992 1 from town centre 
++TELEPORTER: 4300 968 1 to town centre 
++TELEPORTER: 4436 1107 1 to Lyceaeum (west) 

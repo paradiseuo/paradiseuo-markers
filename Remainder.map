@@ -1,0 +1,301 @@
+3
++BLACKSMITH: 748 822 0 House 
++CHAMPIDOL: 7000 1003 0 Champ "Primeval Lich" 
++DUNGEON: 2609 764 0 Solen Hive 
++DUNGEON: 1725 815 0 Solen Hive 
++DUNGEON: 3784 1098 0 Prism of Light 
++DUNGEON: 731 1452 0 Solen Hive 
++DUNGEON: 588 1637 0 Blighted Grove 
++DUNGEON: 770 1647 0 Sanctuary 
++DUNGEON: 1691 2790 0 Solen Hive 
++DUNGEON: 1711 2995 0 Painted Caves 
++DUNGEON: 5578 3018 0 Palace of Paroxysmus 
++DUNGEON: 6009 3775 0 Khaldun 
++DUNGEON: 5882 3819 0 Khaldun 
++EXIT: 6105 80 0 secret exit 
++EXIT: 6025 197 0 abyssal 
++EXIT: 5304 677 0 primevil 
++EXIT: 5135 993 0 eodon 
++HEALER: 6583 184 0 healer 
++MOONGATE: 3524 1205 0 Moongate 
++MOONGATE: 5153 1760 0 Standard-Moongate 
++POINT: 6221 37 0 Szavetra 
++POINT: 6511 79 0 a crystal of prismatic amber 
++POINT: 6174 81 0 Moug-Guur 
++POINT: 6543 84 0 crystal daemons 
++POINT: 5955 90 0 drop 
++POINT: 6577 90 0 crystal hydras and sea serpents 
++POINT: 6256 102 0 Tiana the Guard 
++POINT: 6277 104 0 Dallid the Cook 
++POINT: 6255 107 0 Elder Onallan the Wise 
++POINT: 6257 110 0 Koole the Arcanist 
++POINT: 6243 111 0 Lorekeeper Rollarn the Keeper of Tradition 
++POINT: 6285 114 0 Beotham the Bowcrafter 
++POINT: 6282 117 0 Danoel the Metal Weaver 
++POINT: 6565 121 0 crystal vortexes and ice elementals 
++POINT: 6281 122 0 Tallinin the Cloth Weaver 
++POINT: 6521 124 0 Shimmering Effusion 
++POINT: 6251 126 0 Lorekeeper Oolua the Keeper of Tradition 
++POINT: 6266 127 0 Elder Brae the Wise 
++POINT: 6274 130 0 Canir the Thaumaturgist 
++POINT: 6379 130 0 Chiikkaha the Toothed 
++POINT: 6539 159 0 crystal lattice seekers and wisps 
++POINT: 6578 160 0 to gypsy camp 
++POINT: 6510 169 0 unfrozen mummies and protectors 
++POINT: 6577 176 0 back to dungeon 
++POINT: 6575 181 0 Ramon the Vagabond 
++POINT: 6575 186 0 Torrance the Iron Worker 
++POINT: 6518 370 0 Paroxysmus' Island 
++POINT: 6294 471 0 Kodar the Lost Villager 
++POINT: 6516 477 0 Paroxysmus' Island 
++POINT: 6511 506 0 cauldron 
++POINT: 5305 534 0 , 
++POINT: 2504 563 0 drop 
++POINT: 5217 582 0 , 
++POINT: 6282 621 0 Putrefier 
++POINT: 5306 654 0 , 
++POINT: 949 713 0 faction recall 
++POINT: 6995 733 0 abyssal champ 
++POINT: 5391 757 0 , 
++POINT: 5218 758 0 , 
++POINT: 6991 801 0 drop 
++POINT: 5143 802 0 . 
++POINT: 658 817 0 drop 
++POINT: 6511 847 0 Tangle 
++POINT: 6534 851 0 Abscess 
++POINT: 5406 859 0 , 
++POINT: 6501 875 0 The Frightened Dryad 
++POINT: 6502 875 0 basket 
++POINT: 6260 880 0 Lurg and Grobu 
++POINT: 6585 882 0 Saliva 
++POINT: 6537 895 0 Thrasher 
++POINT: 6512 907 0 Coil 
++POINT: 6501 947 0 Melisande's Corrupted Roots 
++POINT: 4311 955 0 Darius the Wise 
++POINT: 5320 981 0 drop from eodon 
++POINT: 5137 985 0 , 
++POINT: 529 993 0 Winn the Elven Emissary 
++POINT: 7104 1092 0 drop 
++POINT: 3791 1104 0 Lefty the Ticket Seller 
++POINT: 4471 1177 0 drop 
++POINT: 3786 1263 0 Beluah the Scorned 
++POINT: 5867 1411 0 hythloth drop 
++POINT: 1443 1558 0 Gabriel Piete the Renowned Minstrel 
++POINT: 557 1658 0 Jamal the Fisherman 
++POINT: 801 1682 0 Sanctuary Rear Exit [out only] 
++POINT: 1431 1696 0 drop 
++POINT: 592 1745 0 Strongroot 
++POINT: 5143 1761 0 drop 
++POINT: 7043 1888 0 Turtle Champ 
++POINT: 5776 1898 0 Solen Matriarch 
++POINT: 5790 1988 0 Ambitious Solen Queen 
++POINT: 7030 2098 0 drop 
++POINT: 598 2154 0 drop 
++POINT: 3691 2522 0 drop 
++POINT: 5405 2640 0 drop 
++POINT: 1907 2688 0 drop 
++POINT: 5815 2962 0 drop from eodon 
++POINT: 5595 3021 0 Lucius the Adventurer 
++POINT: 5623 3038 0 Palace of Paroxysmus Exit 
++POINT: 5244 3119 0 drop in 
++POINT: 5523 3376 0 drop from primevil 
++POINT: 1279 3734 0 Skeleton of Szandor the Late Architect 
++POINT: 1349 3755 0 Iosep the Exporter 
++POINT: 1325 3779 0 drop 
++POINT: 5501 3974 0 , 
++POINTOFINTEREST: 1134 2596 0 Minax Stronghold 
++SCENIC: 1322 559 0 Valentines' Park 
++SCENIC: 6783 2175 0 Destroyed Moonglow 
++SCENIC: 5790 3376 0 Minax Stronghold Ruins 
++SHRINE: 6934 725 0 shrine 
++SHRINE: 6948 987 0 shrine 
++SHRINE: 6990 1829 0 ankh 
++TELEPORTER: 5265 669 0 to Champ "Fire" 
++TELEPORTER: 5265 683 0 to Champ "Despise" 
++TELEPORTER: 7049 708 0 fire 
++TELEPORTER: 6973 800 0 hythloth 
++TELEPORTER: 5506 814 0 to Ancient Wyrm's Lair (Destard lvl 3) 
++TELEPORTER: 5506 817 0 to Champ "Terathan Keep" 
++TELEPORTER: 613 876 0 Abbey Catacombs entrance (unusable) 
++TELEPORTER: 5140 973 0 to Deceit (lvl 4) 
++TELEPORTER: 5145 973 0 to Champ "Terathan Keep" 
++TELEPORTER: 6942 986 0 lost lands 
++TELEPORTER: 535 992 0 Heartwood Entrance 
++TELEPORTER: 7043 1092 0 oasis 
++TELEPORTER: 5682 1437 0 to Ancient Wyrm's Lair (Destard lvl 3) 
++TELEPORTER: 5682 1440 0 to Champ "Despise" 
++TELEPORTER: 5356 1540 0 to Deceit (lvl 4) 
++TELEPORTER: 5360 1540 0 to Champ "Fire" 
++TELEPORTER: 5173 1589 0 Starroom 
++TELEPORTER: 5140 1773 0 to Champ "Terathan Keep" 
++TELEPORTER: 6949 1816 0 to desert 
++TELEPORTER: 7031 1964 0 to destard 
++TELEPORTER: 5443 2325 0 T1 to the Southeast of Papua 
++TELEPORTER: 6080 2340 0 T4 to the South of this Point 
++TELEPORTER: 5996 2367 0 T3 to the East of Delucia 
++TELEPORTER: 6053 2407 0 T2 to the Northwest of Champ 2 "Ice East" 
++TELEPORTER: 5972 2421 0 , 
++TELEPORTER: 6096 3052 0 to marble 
++TELEPORTER: 5731 3420 0 T5 to "Ice West" 
++TELEPORTER: 5503 3971 0 T6 to "Ice East" 
++TOWN: 7035 353 0 Heartwood 
+-EXIT: 5904 16 0 Hythloth 
+-EXIT: 6173 21 0 Sanctuary 
+-EXIT: 6376 51 0 Sanctuary Rear Exit [out only] 
+-EXIT: 6752 73 0 Lycaeum Basement 
+-EXIT: 6471 75 0 snake pit exit 
+-EXIT: 6256 97 0 camp exit 
+-EXIT: 6260 97 0 camp exit 
+-EXIT: 6263 97 0 camp exit 
+-EXIT: 6269 97 0 camp exit 
+-EXIT: 6273 97 0 camp exit 
+-EXIT: 5396 129 0 Shame 
+-EXIT: 6502 137 0 exit 
+-EXIT: 5875 147 0 Ice (LL) 
+-EXIT: 6471 188 0 Prism of Light 
+-EXIT: 6650 192 0 Empath Abbey Catacombs 
+-EXIT: 5882 243 0 Ice (B) 
+-EXIT: 6303 328 0 Palace of Paroxysmus 
+-EXIT: 6984 338 0 Heartwood 
+-EXIT: 5588 632 0 Despise 
+-EXIT: 5825 632 0 Wrong 
+-EXIT: 5188 638 0 Deceit 
+-EXIT: 7152 760 0 Abyssal Infernal Champion Spawn 
+-EXIT: 6478 863 0 Blighted Grove 
+-EXIT: 6311 892 0 Painted Caves 
+-EXIT: 6523 947 0 exit 
+-EXIT: 5244 1007 0 Destard 
+-EXIT: 6993 1370 0 Primeval Lich Champion Spawn 
+-EXIT: 5792 1415 0 Fire (LL) 
+-EXIT: 5687 1424 0 Fire (B) 
+-EXIT: 5340 1599 0 Terathan Keep 
+-EXIT: 5655 1792 0 Solen Hive [Yew] 
+-EXIT: 5919 1796 0 Solen Hive [Minoc] 
+-EXIT: 5735 1861 0 Solen Hive [Green Thorn entrance/exit] 
+-EXIT: 5456 1863 0 Covetous 
+-EXIT: 5656 2019 0 Solen Hive [Trinsic] 
+-EXIT: 5920 2022 0 Solen Hive [Serpent's Pass] 
+-GATE: 6518 492 0 iron gate 
+-GRAVEYARD: 6190 140 0 graveyard 
+-MOONGATE: 6537 175 0 to buried chamber 
+-MOONGATE: 6515 184 0 back to dungeon 
+-OTHER: 5958 2345 0 from Teleporter T2 "Ice East" 
+-OTHER: 6089 2400 0 from Teleporter T4 Northeast of "Ice East" 
+-POINT: 6276 40 0 Hole C 
+-POINT: 6327 46 0 spike deathtraps 
+-POINT: 6251 69 0 Hole E 
+-POINT: 6523 71 0 landing point 
+-POINT: 6576 72 0 landing point 
+-POINT: 6165 73 0 Hole A 
+-POINT: 6476 75 0 Snake Pit 
+-POINT: 6568 77 0 down 
+-POINT: 6368 79 0 spike deathtrap 
+-POINT: 6503 87 0 landing point 
+-POINT: 6569 91 0 damaging water spray 
+-POINT: 6476 94 0 to snake pit 
+-POINT: 6262 95 0 camp entry 
+-POINT: 6469 97 0 down 
+-POINT: 6554 105 0 down 
+-POINT: 6211 106 0 Hole B 
+-POINT: 6582 109 0 down 
+-POINT: 6555 116 0 landing point 
+-POINT: 6258 126 0 Yellienir the Bark Weaver 
+-POINT: 6159 130 0 Hole D 
+-POINT: 6326 140 0 spike deathtraps 
+-POINT: 6552 142 0 landing point 
+-POINT: 6351 143 0 Landing Point E 
+-POINT: 6328 144 0 spike deathtrap 
+-POINT: 6167 157 0 arrow trap 
+-POINT: 6169 161 0 arrow trap 
+-POINT: 6159 166 0 arrow trap 
+-POINT: 6224 335 0 landing point 
+-POINT: 6237 352 0 acid 
+-POINT: 6413 365 0 acid 
+-POINT: 6379 448 0 acid 
+-POINT: 6321 477 0 damaging gasses 
+-POINT: 6331 497 0 acid [shortcut around daemons] 
+-POINT: 6308 512 0 damaging gasses 
+-POINT: 6396 571 0 acid 
+-POINT: 5331 707 0 from Ancient Wyrm's Lair - Teleporter 
+-POINT: 5606 802 0 from Fire-and Deceit-Teleporter 
+-POINT: 6488 849 0 tree exit 
+-POINT: 6584 880 0 choking gas area 
+-POINT: 6574 889 0 tree entrance 
+-POINT: 5164 1009 0 from Despise-Teleporter 
+-POINT: 5876 1378 0 from Tera-Keep-Teleporter 
+-POINT: 5201 1564 0 from Despice- and Ancient-Wyrm-Teleporter 
+-POINT: 5171 1586 0 from Starroom-Teleporter 
+-POINT: 5143 1774 0 from Tera- Keep-Teleporter 
+-POINT: 5757 1795 0 Solen Tunnel H 
+-POINT: 5853 1849 0 Solen Tunnel B 
+-POINT: 5772 1868 0 Solen Tunnel B 
+-POINT: 5872 1868 0 Solen Tunnel A 
+-POINT: 5898 1878 0 Solen Tunnel A 
+-POINT: 5877 1892 0 Solen Tunnel C 
+-POINT: 5914 1894 0 Solen Tunnel D 
+-POINT: 5728 1895 0 Solen Tunnel H 
+-POINT: 5748 1896 0 Solen Tunnel G 
+-POINT: 5659 1899 0 Solen Tunnel G 
+-POINT: 5810 1906 0 Solen Tunnel C 
+-POINT: 5701 1930 0 Solen Tunnel E 
+-POINT: 5785 1930 0 Solen Tunnel E 
+-POINT: 5712 1953 0 Solen Tunnel F 
+-POINT: 5658 1955 0 Solen Tunnel F 
+-POINT: 5815 2016 0 Solen Tunnel D 
+-POINT: 5490 2348 0 from Teleporter T5 South of Papua 
+-POINT: 5972 2418 0 from Teleporter T6 East of Delucia 
+-POINT: 5814 3548 0 from Teleporter T1 "Ice West" 
+-POINTOFINTEREST: 5822 52 0 mage tower 
+-POINTOFINTEREST: 6510 86 0 energy squiggle puzzle 
+-POINTOFINTEREST: 6765 90 0 Book of Truth 
+-POINTOFINTEREST: 6589 178 0 enhanced arcane circle 
+-POINTOFINTEREST: 6535 180 0 giant crystal 
+-POINTOFINTEREST: 5443 187 0 mage tower 
+-POINTOFINTEREST: 6417 408 0 stepping stones 
+-POINTOFINTEREST: 6389 454 0 stepping stones 
+-POINTOFINTEREST: 6288 461 0 daemon chamber 
+-POINTOFINTEREST: 6407 478 0 stepping stones 
+-POINTOFINTEREST: 6502 519 0 stepping stones 
+-POINTOFINTEREST: 6408 576 0 stepping stones 
+-POINTOFINTEREST: 1398 1739 0 Despise Invasion Memorial 
+-POINTOFINTEREST: 5874 1800 0 Solen Nest 
+-POINTOFINTEREST: 5454 1802 0 dragon's lair 
+-POINTOFINTEREST: 5743 1814 0 Solen Nest 
+-POINTOFINTEREST: 5666 1869 0 Secret Solen Nest 
+-POINTOFINTEREST: 5802 1922 0 water vats 
+-POINTOFINTEREST: 5670 1926 0 water purifier 
+-POINTOFINTEREST: 5914 1931 0 Solen Nest 
+-POINTOFINTEREST: 5736 1938 0 Solen Nest 
+-POINTOFINTEREST: 5477 1986 0 dread spider nest 
+-SCENIC: 6396 359 0 acid waterfall 
+-SCENIC: 5780 1831 0 Zoogi garden 
+-SCENIC: 5831 1912 0 giant beetle pen 
+-SCENIC: 5768 1961 0 dread spider nest 
+-SCENIC: 5838 1991 0 giant beetle pen 
+-STAIRS: 6319 20 0 Ladder A 
+-STAIRS: 6356 32 0 Ladder B 
+-STAIRS: 6316 63 0 Ladder D 
+-STAIRS: 6375 125 0 Ladder C 
+-STAIRS: 6325 143 0 Ladder E? (currently not working) 
+-STAIRS: 5573 629 0 up 
+-STAIRS: 5572 633 0 down 
+-STAIRS: 5170 1569 0  
+-STAIRS: 5596 1841 0 down to dragon's lair 
+-TELEPORTER: 6236 15 0 to previous area 
+-TELEPORTER: 6243 41 0 debris path 
+-TELEPORTER: 6253 55 0 debris path 
+-TELEPORTER: 6244 58 0 debris path 
+-TELEPORTER: 6180 59 0 debris path 
+-TELEPORTER: 6261 87 0 debris path 
+-TELEPORTER: 6176 96 0 debris path 
+-TELEPORTER: 6188 131 0 debris path 
+-TELEPORTER: 6176 176 0 to next area 
+-TELEPORTER: 5868 527 0 to secret chamber 
+-TELEPORTER: 5704 625 0 to center of room 
+-TELEPORTER: 5699 662 0 to main dungeon 
+-TELEPORTER: 6588 867 0 tree exit 
+-TELEPORTER: 6472 868 0 tree entrance 
+-TERRAIN: 5889 1842 0 sinkhole 
+-TERRAIN: 5708 1844 0 sinkhole 
+-TERRAIN: 5887 1922 0 sinkhole 
+-TERRAIN: 5784 2022 0 sinkhole 
