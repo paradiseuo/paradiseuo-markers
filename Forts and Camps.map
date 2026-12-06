@@ -1,10 +1,10 @@
 3
 +TENT: 853 1687 0 Brigand Camp 
-+KEEP: 2176 1372 0 Cove Orc Fort 
-+KEEP: 5211 3611 0 Delucia Orc Fort 
++FORT: 2176 1372 0 Cove Orc Fort 
++FORT: 5211 3611 0 Delucia Orc Fort 
 +TENT: 2533 654 0 Gypsy Camp 
-+KEEP: 1152 2958 0 Lizardman Fort 
++FORT: 1152 2958 0 Lizardman Fort 
 +TENT: 2590 532 0 Mining Camp 
 +TENT: 5440 3076 0 Ophidian Camp 
 +TENT: 1065 2488 0 Ratman Camp 
-+KEEP: 632 1484 0 Yew Orc Fort 
++FORT: 632 1484 0 Yew Orc Fort 
