@@ -13,14 +13,14 @@
 +LANDMARK: 1415 2105 0 Guard Outpost 
 +LANDMARK: 1680 2471 0 Guard Outpost 
 +LANDMARK: 1682 2675 0 Guard Outpost 
-+LOGCABIN: 1609 3531 0 Honor Hut 
++HUTPOINT: 1609 3531 0 Honor Hut 
 +LANDMARK: 5291 1169 0 Jail 
 +LANDMARK: 1323 1624 0 Lord British's Castle 
 +LANDMARK: 4511 1376 0 Moonglow Zoo 
-+LOGCABIN: 784 2242 0 Ranger Huts 
-+LOGCABIN: 1594 2155 0 South Britain Hut 
++HUTPOINT: 784 2242 0 Ranger Huts 
++HUTPOINT: 1594 2155 0 South Britain Hut 
 +LANDMARK: 2059 804 0 Stonegate 
 +LANDMARK: 4708 1116 0 Moonglow Telescope 
 +LANDMARK: 4312 1000 0 The Lycaeum 
 +LANDMARK: 1256 865 0 Training Tower 
-+LOGCABIN: 3342 576 0 Trappers' Huts 
++HUTPOINT: 3342 576 0 Trappers' Huts 
