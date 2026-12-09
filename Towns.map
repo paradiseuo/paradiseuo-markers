@@ -52,8 +52,6 @@
 -BAKER: 559 995 0 The Jolly Baker 
 -BAKER: 4392 1068 0 Mage's Bread 
 -BAKER: 1450 1617 0 Good Eats 
--BAKER: 3683 2171 0 The Bread Basket 
--BAKER: 3755 2227 0 Baker's Dozen 
 -BAKER: 3610 2577 0 Now You're Cookin' 
 -BAKER: 1880 2802 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
@@ -68,8 +66,8 @@
 -BANK: 1655 1606 0 East Britain Bank 
 -BANK: 1425 1690 0 The First Bank of Britain 
 -BANK: 587 2146 0 Bank of Skara Brae 
--BANK: 3734 2149 0 Bank of Magincia 
 -BANK: 2731 2192 0 A Place Fer Yer Stuff 
+-BANK: 3785 2242 0 Bank of Magincia 
 -BANK: 3695 2511 0 Bank of Ocllo 
 -BANK: 1897 2684 0 Trinsic Royal Bank 
 -BANK: 1813 2825 0 Bank of Britannia: Trinsic Branch 
@@ -88,6 +86,7 @@
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
 -BLACKSMITH: 2637 2075 0 Cutlass Smithing 
 -BLACKSMITH: 630 2194 0 On Guard Armoury 
+-BLACKSMITH: 3705 2246 0 Magincia Blacksmith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
 -BLACKSMITH: 3007 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3705 0 First Defense 
@@ -141,7 +140,6 @@
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 to surface 
 -FISHERMANSGUILD: 2963 813 0 Fishermen's Guild 
--FISHERMANSGUILD: 3685 2256 0 Fisherman's Guild and Supplies 
 -FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
 -FLETCHER: 2861 812 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
@@ -168,7 +166,6 @@
 -HEALER: 1472 1607 0 Healer of Britain 
 -HEALER: 2709 2130 0 Healer of Buccaneer's Den 
 -HEALER: 620 2218 0 Healer of Skara Brae 
--HEALER: 3687 2227 0 Healer of Magincia 
 -HEALER: 3629 2608 0 Healer of Ocllo 
 -HEALER: 1911 2805 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
@@ -189,7 +186,6 @@
 -INN: 1585 1591 0 The Wayfarer's Inn 
 -INN: 1493 1619 0 Sweet Dreams 
 -INN: 2715 2098 0 The Peg Leg Inn 
--INN: 3695 2160 0 The Stag and Lion 
 -INN: 554 2178 0 The Shattered Skull 
 -INN: 595 2248 0 The Falconer's Inn 
 -INN: 3673 2614 0 The Bountiful Harvest 
@@ -204,7 +200,6 @@
 -JEWELER: 3778 1172 0 Jewel of the Isle 
 -JEWELER: 1655 1642 0 A Girl's Best Friend 
 -JEWELER: 1451 1679 0 Premier Gems 
--JEWELER: 3661 2183 0 The Family Jewels 
 -JEWELER: 1895 2809 0 The Pearl of Trinsic 
 -JEWELER: 5662 3150 0 Strange Rocks 
 -JEWELER: 1447 3981 0 The Pearl of Jhelom 
@@ -224,7 +219,6 @@
 -MAGE: 1590 1654 0 Incantations & Enchantments 
 -MAGE: 659 2141 0 Mystic Treasures 
 -MAGE: 602 2180 0 Mages' Menagerie 
--MAGE: 3704 2222 0 Magincia's Magicka 
 -MAGE: 3628 2541 0 Guild Hall 
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
@@ -242,7 +236,6 @@
 -MINERSGUILD: 2455 487 0 The Matewan 
 -MINERSGUILD: 2855 734 0 The Ore of Vesper 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
--MINERSGUILD: 3665 2140 0 Magincia Miner's Guild 
 -OTHER: 2891 744 0 The Musician's Hall 
 -OTHER: 1947 2677 0 Mess Hall 
 -PAINTER: 2906 710 0 The Colored Canvass 
@@ -283,8 +276,6 @@
 -PROVISIONER: 2453 425 0 The Old Miners' Supplies 
 -PROVISIONER: 2532 548 0 The Survival Shop 
 -PROVISIONER: 2992 638 0 The Adventurer's Supplies 
--PROVISIONER: 535 867 0 The Adventurer's Friend 
--PROVISIONER: 2838 868 0 The Adventurer's Friend 
 -PROVISIONER: 4417 1064 0 The Scholar's Goods 
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
 -PROVISIONER: 1469 1668 0 Britain's Premier Provisioners and Fish Shoppe 
@@ -310,7 +301,7 @@
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
 -SHIPWRIGHT: 3700 1214 0 Seaborne Ships 
 -SHIPWRIGHT: 1416 1754 0 The Oaken Oar 
--SHIPWRIGHT: 3667 2252 0 The Furled Sail 
+-SHIPWRIGHT: 3669 2258 0 The Furled Sail 
 -SHIPWRIGHT: 592 2277 0 Superior Ships 
 -SHIPWRIGHT: 3632 2640 0 Anchors Aweigh 
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
@@ -337,7 +328,7 @@
 -TAILOR: 1547 1659 0 The Right Fit 
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
 -TAILOR: 650 2180 0 Shear Pleasure 
--TAILOR: 3666 2235 0 Stitchin' Time 
+-TAILOR: 3705 2250 0 Stitchin' Time 
 -TAILOR: 3667 2586 0 A Stitch In Time 
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
@@ -361,8 +352,8 @@
 -TAVERN: 1498 1691 0 The Blue Boar 
 -TAVERN: 1427 1716 0 The Cat's Lair 
 -TAVERN: 1547 1768 0 The Unicorn's Horn 
--TAVERN: 3730 2218 0 Great Horns Tavern 
 -TAVERN: 2680 2238 0 The Pirate's Plunder 
+-TAVERN: 3693 2252 0 Magincia Tavern 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
@@ -374,7 +365,6 @@
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
 -TINKER: 2461 457 0 Gears and Gadgets 
 -TINKER: 2899 790 0 The Gadget's Corner 
--TINKER: 3720 2126 0 The Tic-Toc Shop 
 -TINKER: 5726 3243 0 Tinker's Paradise 
 -TINKER: 2940 3500 0 Tinker of the Isle 
 -TINKER: 1404 3805 0 Gadgets and Things 
