@@ -1,16 +1,16 @@
 3
 +DUNGEON: 1492 1641 0 Britain Sewers 
 +EXIT: 5126 3144 0 Marble Island Passage 
-+GRAVEYARD: 5696 3660 0 Vesper Cemetery Passage 
-+LANDMARK: 2775 893 0 Vesper Cemetery Passage 
 +LANDMARK: 1958 2068 0 Marble Island Passage 
 +POINT: 2404 218 0 North Mines Passage 
++POINT: 2763 873 0 Vesper Cemetery Passage 
 +POINT: 5974 2694 0 Serpent Pillar (say sueacron) 
 +POINT: 5266 2757 0 Serpent Pillar (say sueacron) 
 +POINT: 2986 2887 0 Serpent Pillar (say doracron) 
 +POINT: 425 3279 0 Serpent Pillar (say doracron) 
 +POINT: 1628 3318 0 Delucia Passage 
 +POINT: 6075 3330 0 Passage to Britain 
++POINT: 5696 3660 0 Vesper Cemetery Passage 
 +POINT: 5138 3665 0 Delucia Passage 
 +POINT: 6084 3674 0 Passage to North Mines 
 +POINT: 5150 4063 0 Delucia Passage 
