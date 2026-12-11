@@ -142,6 +142,7 @@
 -DOCKS: 1372 3908 0 Jhelom Docks 
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 to surface 
+-FARMERSMARKET: 3024 764 0 Farmer's Market 
 -FISHERMANSGUILD: 2961 816 0 Fishermen's Guild 
 -FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
 -FLETCHER: 2861 811 0 The Ranger's Tool 
@@ -232,7 +233,6 @@
 -MAGE: 1424 3975 0 Jhelom Mage 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
--MARKET: 3024 764 0 Farmer's Market 
 -MARKET: 3016 780 0 Fisherman's Wharf 
 -MARKET: 4481 1085 0 Farmer's Market 
 -MARKET: 611 2157 0 Farmer's Market 
