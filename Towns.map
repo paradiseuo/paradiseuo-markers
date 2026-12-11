@@ -12,8 +12,8 @@
 +TOWN: 2884 839 0 Vesper 
 +TOWN: 504 942 0 Yew 
 +TOWN: 4457 1117 0 Moonglow 
++TOWN: 2260 1204 0 Cove 
 +TOWN: 3600 1231 0 Nujel'm 
-+TOWN: 2263 1237 0 Cove 
 +TOWN: 1546 1634 0 Britain 
 +TOWN: 2720 2110 0 Buccaneer's Den 
 +TOWN: 3735 2200 0 Magincia 
@@ -32,7 +32,7 @@
 -ARMS: 2865 852 0 The Ironworks 
 -ARMS: 4392 1117 0 The Mighty Axe 
 -ARMS: 4440 1162 0 Second Defense Armory 
--ARMS: 2217 1170 0 The Warrior's Supplies 
+-ARMS: 2216 1168 0 The Warrior's Supplies 
 -ARMS: 1365 1575 0 The Lord's Arms 
 -ARMS: 1481 1584 0 Strength and Steel 
 -ARMS: 1437 1647 0 Heavy Metal Armorer 
@@ -62,6 +62,7 @@
 -BANK: 2881 684 0 The Mint of Vesper 
 -BANK: 652 820 0 Abbey Banker 
 -BANK: 4471 1156 0 First Bank of Moonglow and Tinkers' Guild 
+-BANK: 2228 1199 0 Bank of Cove 
 -BANK: 3764 1317 0 Bank of Nujel'm 
 -BANK: 1655 1606 0 East Britain Bank 
 -BANK: 1425 1690 0 The First Bank of Britain 
@@ -125,7 +126,8 @@
 -DOCKS: 517 778 0 Yew Docks 
 -DOCKS: 3034 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
--DOCKS: 2256 1181 0 Cove Dock 
+-DOCKS: 2256 1169 0 Cove Dock 
+-DOCKS: 2188 1421 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
 -DOCKS: 2752 2155 0 Buccaneer's Den Docks 
 -DOCKS: 656 2235 0 Skara Brae Docks 
@@ -163,7 +165,7 @@
 -HEALER: 532 958 0 Healer of Yew 
 -HEALER: 647 1087 0 Deep Forest Healing 
 -HEALER: 4392 1089 0 Moonglow Healer 
--HEALER: 2245 1231 0 The Healing Hand 
+-HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
 -HEALER: 2709 2130 0 Healer of Buccaneer's Den 
 -HEALER: 620 2218 0 Healer of Skara Brae 
@@ -250,7 +252,9 @@
 -POINTOFINTEREST: 618 886 0 Ye Olde Winery 
 -POINTOFINTEREST: 2743 980 0 Vesper Guard Tower 
 -POINTOFINTEREST: 2923 981 0 Vesper Museum 
--POINTOFINTEREST: 2212 1115 0 Watchtower 
+-POINTOFINTEREST: 2212 1116 0 Watchtower 
+-POINTOFINTEREST: 2276 1200 0 Guard Tower 
+-POINTOFINTEREST: 2284 1227 0 Guard Tower 
 -POINTOFINTEREST: 3690 1284 0 Nujel'm Palace 
 -POINTOFINTEREST: 3727 1361 0 The Chessboard 
 -POINTOFINTEREST: 3715 1383 0 Debtor's Prison 
