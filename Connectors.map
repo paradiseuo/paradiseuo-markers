@@ -24,4 +24,4 @@
 -CHAIN: 6004 1379 0 Delucia Passage 
 -CHAIN: 5899 1410 0 Delucia Passage [Trinsic forest] 
 -CHAIN: 6141 1430 0 to Hopper's Bog 
--CHAIN: 6031 1500 0 to Britain 
+-EXIT: 6032 1498 0 to Britain 
