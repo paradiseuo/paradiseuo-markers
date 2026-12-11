@@ -9,7 +9,7 @@
 +TAVERN: 4543 2302 0 Winds Tavern 
 +TOWN: 5252 104 0 Wind 
 +TOWN: 2502 522 0 Minoc 
-+TOWN: 2939 750 0 Vesper 
++TOWN: 2940 748 0 Vesper 
 +TOWN: 504 942 0 Yew 
 +TOWN: 4457 1117 0 Moonglow 
 +TOWN: 2275 1199 0 Cove 
@@ -143,9 +143,9 @@
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 to surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
--FISHERMANSGUILD: 2961 816 0 Fishermen's Guild 
+-FISHERMANSGUILD: 2960 815 0 Fishermen's Guild 
 -FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
--FLETCHER: 2861 811 0 The Ranger's Tool 
+-FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 2434 438 0 Guild Hall 
@@ -235,7 +235,6 @@
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2505 432 0 The Golden Pick Axe 
 -MINERSGUILD: 2455 487 0 The Matewan 
--MINERSGUILD: 2855 734 0 The Ore of Vesper 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
 -PAINTER: 4525 1060 0 Academy of Arts 
@@ -346,7 +345,7 @@
 -TANNER: 3602 2615 0 Better Leather Tannery 
 -TANNER: 1991 2867 0 Trinsic Fine Skins 
 -TAVERN: 2475 397 0 The Barnacle 
--TAVERN: 2901 910 0 The Marsh Hall 
+-TAVERN: 2900 909 0 The Marsh Hall 
 -TAVERN: 3770 1228 0 Mystical Spirits 
 -TAVERN: 3736 1255 0 The Silver Bow 
 -TAVERN: 1620 1586 0 The Salty Dog 
