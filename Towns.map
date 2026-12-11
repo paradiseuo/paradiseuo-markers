@@ -12,8 +12,8 @@
 +TOWN: 2884 839 0 Vesper 
 +TOWN: 504 942 0 Yew 
 +TOWN: 4457 1117 0 Moonglow 
++TOWN: 2260 1204 0 Cove 
 +TOWN: 3600 1231 0 Nujel'm 
-+TOWN: 2263 1237 0 Cove 
 +TOWN: 1546 1634 0 Britain 
 +TOWN: 2720 2110 0 Buccaneer's Den 
 +TOWN: 3735 2200 0 Magincia 
@@ -126,7 +126,7 @@
 -DOCKS: 517 778 0 Yew Docks 
 -DOCKS: 3034 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
--DOCKS: 2256 1181 0 Cove Dock 
+-DOCKS: 2256 1169 0 Cove Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
 -DOCKS: 2752 2155 0 Buccaneer's Den Docks 
 -DOCKS: 656 2235 0 Skara Brae Docks 
@@ -164,7 +164,7 @@
 -HEALER: 532 958 0 Healer of Yew 
 -HEALER: 647 1087 0 Deep Forest Healing 
 -HEALER: 4392 1089 0 Moonglow Healer 
--HEALER: 2245 1231 0 The Healing Hand 
+-HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
 -HEALER: 2709 2130 0 Healer of Buccaneer's Den 
 -HEALER: 620 2218 0 Healer of Skara Brae 
