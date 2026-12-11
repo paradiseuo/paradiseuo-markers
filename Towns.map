@@ -9,7 +9,7 @@
 +TAVERN: 4543 2302 0 Winds Tavern 
 +TOWN: 5252 104 0 Wind 
 +TOWN: 2502 522 0 Minoc 
-+TOWN: 2884 839 0 Vesper 
++TOWN: 2887 827 0 Vesper 
 +TOWN: 504 942 0 Yew 
 +TOWN: 4457 1117 0 Moonglow 
 +TOWN: 2275 1199 0 Cove 
@@ -28,8 +28,8 @@
 -ARCHERSGUILD: 554 2145 0 Rangers' Guild 
 -ARMOURERSGUILD: 1437 3884 0 Hand of Death 
 -ARMS: 2533 576 0 Warrior's Battle Gear 
--ARMS: 2835 805 0 Warrior's Companion 
--ARMS: 2865 852 0 The Ironworks 
+-ARMS: 2836 803 0 Warrior's Companion 
+-ARMS: 2867 853 0 The Ironworks 
 -ARMS: 4392 1117 0 The Mighty Axe 
 -ARMS: 4440 1162 0 Second Defense Armory 
 -ARMS: 2216 1168 0 The Warrior's Supplies 
@@ -48,7 +48,7 @@
 -ARMS: 1456 3850 0 Jhelom Armory 
 -ARMS: 1475 3865 0 Call to Arms 
 -BAKER: 5351 56 0 Mage's Appetite 
--BAKER: 2998 760 0 The Twisted Oven 
+-BAKER: 3000 764 0 The Twisted Oven 
 -BAKER: 559 995 0 The Jolly Baker 
 -BAKER: 4392 1068 0 Mage's Bread 
 -BAKER: 1450 1617 0 Good Eats 
@@ -59,7 +59,7 @@
 -BAKER: 1364 3732 0 Baker's Dozen 
 -BANK: 5346 74 0 Wind Bank 
 -BANK: 2503 552 0 Bank of Minoc 
--BANK: 2881 684 0 The Mint of Vesper 
+-BANK: 2880 684 0 The Mint of Vesper 
 -BANK: 652 820 0 Abbey Banker 
 -BANK: 4471 1156 0 First Bank of Moonglow and Tinkers' Guild 
 -BANK: 2228 1199 0 Bank of Cove 
@@ -80,7 +80,7 @@
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
 -BARDICGUILD: 3740 1197 0 Bards' Guild 
 -BARDICGUILD: 3665 2531 0 Bards' Guild 
--BEEKEEPER: 2957 705 0 The Busy Bees 
+-BEEKEEPER: 2957 706 0 The Busy Bees 
 -BLACKSMITH: 2471 564 0 The Forgery 
 -BLACKSMITH: 3546 1185 0 Nujel'm Blacksmith 
 -BLACKSMITH: 3554 1202 0 Public Smithing 
@@ -99,7 +99,7 @@
 -BOWYER: 590 2205 0 Bloody Bowman 
 -BOWYER: 3054 3369 0 Silver Serpent Bows 
 -BUTCHER: 2438 410 0 The Slaughtered Cow 
--BUTCHER: 2992 776 0 The Butcher's Knife 
+-BUTCHER: 2992 780 0 The Butcher's Knife 
 -BUTCHER: 529 1008 0 Yew's Finest Cuts 
 -BUTCHER: 4395 1137 0 The Fatted Calf 
 -BUTCHER: 3555 1171 0 Nujel'm Butcher 
@@ -111,7 +111,7 @@
 -BUTCHER: 2912 3485 0 Serpent Hold Meats 
 -BUTCHER: 1457 4028 0 Finest Cuts 
 -CARPENTER: 2513 477 0 The Oak Throne 
--CARPENTER: 2917 798 0 The Hammer and Nail 
+-CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 570 1015 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1085 0 The Mage's Seat 
 -CARPENTER: 1430 1597 0 The Saw Horse 
@@ -120,11 +120,11 @@
 -CARPENTER: 5691 3209 0 The Carpentry House 
 -CARPENTER: 1435 3820 0 From Tree to Yew 
 -CAVALRYGUILD: 1578 1558 0 Guild Hall 
--CUSTOMS: 2944 934 0 Vesper Customs 
+-CUSTOMS: 2944 936 0 Vesper Customs 
 -CUSTOMS: 3717 1228 0 Seaborne Ships 
 -CUSTOMS: 1476 1745 0 Customs 
 -DOCKS: 517 778 0 Yew Docks 
--DOCKS: 3034 827 0 Vesper Docks 
+-DOCKS: 3043 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
 -DOCKS: 2255 1168 0 Cove Dock 
 -DOCKS: 2187 1420 0 Orc Fort Dock 
@@ -142,13 +142,17 @@
 -DOCKS: 1372 3908 0 Jhelom Docks 
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 to surface 
--FISHERMANSGUILD: 2963 813 0 Fishermen's Guild 
+-FARMERSMARKET: 3024 764 0 Farmer's Market 
+-FISHERMANSGUILD: 2961 816 0 Fishermen's Guild 
 -FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
--FLETCHER: 2861 812 0 The Ranger's Tool 
+-FLETCHER: 2861 811 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 2434 438 0 Guild Hall 
--GUILD: 2843 944 0 Guild Hall 
+-GUILD: 2907 709 0 The Colored Canvas 
+-GUILD: 2888 744 0 The Musician's Hall 
+-GUILD: 2841 907 0 Vesper Militia 
+-GUILD: 2844 944 0 Banquet Hall 
 -GUILD: 616 980 0 Guild Hall 
 -GUILD: 4478 1126 0 Guild Hall 
 -GUILD: 3769 1190 0 Guild Hall 
@@ -180,8 +184,8 @@
 -INN: 5310 34 0 Bunkhouse 
 -INN: 5218 175 0 Windy Inn 
 -INN: 610 810 0 Abbey Innkeeper 
--INN: 2962 885 0 Vesper Youth Hostel 
--INN: 2782 969 0 The Ironwood Inn 
+-INN: 2961 880 0 Vesper Youth Hostel 
+-INN: 2783 968 0 The Ironwood Inn 
 -INN: 4484 1064 0 Moonglow Student Hostel 
 -INN: 4401 1165 0 The Scholar's Inn 
 -INN: 3732 1306 0 Restful Slumber 
@@ -199,7 +203,7 @@
 -INN: 2967 3408 0 The Broken Arrow Inn 
 -INN: 1360 3815 0 The Morning Star Inn 
 -INN: 5197 4060 0 The Barely Inn 
--JEWELER: 2882 723 0 The Shimmering Jewel 
+-JEWELER: 2877 722 0 The Shimmering Jewel 
 -JEWELER: 3778 1172 0 Jewel of the Isle 
 -JEWELER: 1655 1642 0 A Girl's Best Friend 
 -JEWELER: 1451 1679 0 Premier Gems 
@@ -215,7 +219,7 @@
 -LIBRARY: 1387 3771 0 Jhelom Library 
 -MAGE: 5148 60 0 Wind Alchemy 
 -MAGE: 5301 88 0 The Alchemist of Wind 
--MAGE: 2892 654 0 The Bubbling Brew 
+-MAGE: 2892 652 0 The Bubbling Brew 
 -MAGE: 2918 672 0 The Magical Light 
 -MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
@@ -229,8 +233,7 @@
 -MAGE: 1424 3975 0 Jhelom Mage 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
--MARKET: 3019 766 0 Farmer's Market 
--MARKET: 3018 785 0 Fisherman's Wharf 
+-MARKET: 3016 780 0 Fisherman's Wharf 
 -MARKET: 4481 1085 0 Farmer's Market 
 -MARKET: 611 2157 0 Farmer's Market 
 -MARKET: 1392 3824 0 Farmer's Market 
@@ -239,9 +242,7 @@
 -MINERSGUILD: 2455 487 0 The Matewan 
 -MINERSGUILD: 2855 734 0 The Ore of Vesper 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
--OTHER: 2891 744 0 The Musician's Hall 
 -OTHER: 1947 2677 0 Mess Hall 
--PAINTER: 2906 710 0 The Colored Canvass 
 -PAINTER: 4525 1060 0 Academy of Arts 
 -PAINTER: 3638 2499 0 Paint and More 
 -POINT: 5165 246 0 Entrance 
@@ -250,8 +251,8 @@
 -POINTOFINTEREST: 2429 528 0 Minoc Town Hall 
 -POINTOFINTEREST: 553 826 0 Yew Mill 
 -POINTOFINTEREST: 618 886 0 Ye Olde Winery 
--POINTOFINTEREST: 2743 980 0 Vesper Guard Tower 
--POINTOFINTEREST: 2923 981 0 Vesper Museum 
+-POINTOFINTEREST: 2924 980 0 Vesper Museum 
+-POINTOFINTEREST: 2743 983 0 Vesper Guard Tower 
 -POINTOFINTEREST: 2211 1115 0 Watchtower 
 -POINTOFINTEREST: 3690 1284 0 Nujel'm Palace 
 -POINTOFINTEREST: 3727 1361 0 The Chessboard 
@@ -278,7 +279,8 @@
 -PROVISIONER: 5154 97 0 Mage's Things 
 -PROVISIONER: 2453 425 0 The Old Miners' Supplies 
 -PROVISIONER: 2532 548 0 The Survival Shop 
--PROVISIONER: 2992 638 0 The Adventurer's Supplies 
+-PROVISIONER: 2992 639 0 The Adventurer's Supplies 
+-PROVISIONER: 2844 868 0 The Adventurer's Friend 
 -PROVISIONER: 4417 1064 0 The Scholar's Goods 
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
 -PROVISIONER: 1469 1668 0 Britain's Premier Provisioners and Fish Shoppe 
@@ -293,14 +295,14 @@
 -PROVISIONER: 1444 3794 0 Needful Things 
 -PROVISIONER: 5219 4012 0 The Supply Depot 
 -REAGENTS: 5215 117 0 Magical Supplies 
--REAGENTS: 2992 844 0 The Magician's Friend 
+-REAGENTS: 2994 837 0 The Magician's Friend 
 -REAGENTS: 4416 1112 0 Moonglow Reagent Shop 
 -REAGENTS: 4416 1133 0 Herbal Splendor 
 -REAGENTS: 1498 1659 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
 -REAGENTS: 3013 3353 0 Britainian Herbs 
 -ROGUESGUILD: 1442 1662 0 Guild Hall 
--SHIPWRIGHT: 2997 819 0 The Majestic Boat 
+-SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
 -SHIPWRIGHT: 3700 1214 0 Seaborne Ships 
 -SHIPWRIGHT: 1416 1754 0 The Oaken Oar 
@@ -312,6 +314,7 @@
 -SHIPWRIGHT: 1452 3747 0 Sailor's Keeper 
 -SORCERERSGUILD: 4684 1412 0 Guild Hall 
 -STABLE: 2526 375 0 Stables 
+-STABLE: 2874 662 0 Vesper Stallions 
 -STABLE: 1510 1543 0 The Bucking Horse Stables 
 -STABLE: 1385 1658 0 The Stables 
 -STABLE: 1296 1759 0 Sosarian Steeds 
@@ -323,8 +326,8 @@
 -STABLE: 2905 3517 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5203 86 0 Windy Clothes 
--TAILOR: 2961 621 0 The Spinning Wheel 
--TAILOR: 2840 885 0 The Spinning Wheel 
+-TAILOR: 2960 623 0 The Spinning Wheel 
+-TAILOR: 2844 884 0 The Spinning Wheel 
 -TAILOR: 4458 1060 0 Scholar's Cut 
 -TAILOR: 3774 1265 0 Tailor of the Isle 
 -TAILOR: 1385 1593 0 Lord British's Tailor 
@@ -348,7 +351,7 @@
 -TANNER: 3602 2615 0 Better Leather Tannery 
 -TANNER: 1991 2867 0 Trinsic Fine Skins 
 -TAVERN: 2475 397 0 The Barnacle 
--TAVERN: 2901 908 0 The Marsh Hall 
+-TAVERN: 2901 910 0 The Marsh Hall 
 -TAVERN: 3770 1228 0 Mystical Spirits 
 -TAVERN: 3736 1255 0 The Silver Bow 
 -TAVERN: 1620 1586 0 The Salty Dog 
@@ -367,14 +370,13 @@
 -THEATER: 1424 4016 0 Performing Arts Center 
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
 -TINKER: 2461 457 0 Gears and Gadgets 
--TINKER: 2899 790 0 The Gadget's Corner 
+-TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
 -TINKER: 2940 3500 0 Tinker of the Isle 
 -TINKER: 1404 3805 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
 -WARRIORSGUILD: 2482 428 0 The New World Order 
--WARRIORSGUILD: 2841 907 0 The Champions of Light 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
 -WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
