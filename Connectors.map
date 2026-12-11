@@ -3,6 +3,7 @@
 +CHAIN: 318 789 0 Yew Prison altar (to lighthouse) 
 +CHAIN: 4545 851 0 Portal to Papua (say recdu) 
 +CHAIN: 2763 875 0 Vesper Cemetery Passage 
++CHAIN: 1492 1641 0 Britain Sewers 
 +CHAIN: 1958 2068 0 Marble Island Passage 
 +CHAIN: 5671 2391 0 Lighthouse (to Yew Prison) 
 +CHAIN: 5974 2694 0 Serpent Pillar (say sueacron) 
@@ -17,12 +18,12 @@
 +CHAIN: 5138 3665 0 Delucia Passage 
 +CHAIN: 6084 3674 0 Passage to North Mines 
 +CHAIN: 5905 4069 0 Portal to Temple Isle 
--CHAIN: 6026 1344 0 To City of the Dead 
--CHAIN: 6002 1378 0 To Delucia 
--CHAIN: 6138 1409 0 To Britain Sewers 
--CHAIN: 5961 1409 0 To Upper Delucia Passage 
--CHAIN: 6127 1411 0 To Hopper's Bog 
--CHAIN: 5918 1412 0 To Lower Delucia Passage 
--CHAIN: 6141 1430 0 To the Lost Lands 
+-EXIT: 6026 1344 0 To City of the Dead 
+-EXIT: 6002 1378 0 To Delucia 
+-EXIT: 5961 1409 0 To Upper Delucia Passage 
+-EXIT: 6138 1409 0 To Britain Sewers 
+-EXIT: 6127 1411 0 To Hopper's Bog 
 -EXIT: 5899 1411 0 To the Trinsic Jungles 
+-EXIT: 5918 1412 0 To Lower Delucia Passage 
+-EXIT: 6141 1430 0 To the Lost Lands 
 -EXIT: 6032 1498 0 To Britain 
