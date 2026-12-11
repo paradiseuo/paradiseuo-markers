@@ -12,7 +12,7 @@
 +TOWN: 2884 839 0 Vesper 
 +TOWN: 504 942 0 Yew 
 +TOWN: 4457 1117 0 Moonglow 
-+TOWN: 2260 1204 0 Cove 
++TOWN: 2275 1199 0 Cove 
 +TOWN: 3600 1231 0 Nujel'm 
 +TOWN: 1546 1634 0 Britain 
 +TOWN: 2720 2110 0 Buccaneer's Den 
@@ -126,8 +126,8 @@
 -DOCKS: 517 778 0 Yew Docks 
 -DOCKS: 3034 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
--DOCKS: 2256 1169 0 Cove Dock 
--DOCKS: 2188 1421 0 Orc Fort Dock 
+-DOCKS: 2255 1168 0 Cove Dock 
+-DOCKS: 2187 1420 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
 -DOCKS: 2752 2155 0 Buccaneer's Den Docks 
 -DOCKS: 656 2235 0 Skara Brae Docks 
@@ -252,7 +252,7 @@
 -POINTOFINTEREST: 618 886 0 Ye Olde Winery 
 -POINTOFINTEREST: 2743 980 0 Vesper Guard Tower 
 -POINTOFINTEREST: 2923 981 0 Vesper Museum 
--POINTOFINTEREST: 2212 1116 0 Watchtower 
+-POINTOFINTEREST: 2211 1115 0 Watchtower 
 -POINTOFINTEREST: 3690 1284 0 Nujel'm Palace 
 -POINTOFINTEREST: 3727 1361 0 The Chessboard 
 -POINTOFINTEREST: 3715 1383 0 Debtor's Prison 
