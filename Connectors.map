@@ -20,10 +20,10 @@
 +CHAIN: 5905 4069 0 Portal to Temple Isle 
 -CHAIN: 6026 1344 0 To City of the Dead 
 -CHAIN: 6002 1378 0 To Delucia 
--CHAIN: 6138 1409 0 To Britain Sewers 
 -CHAIN: 5961 1409 0 To Upper Delucia Passage 
--CHAIN: 6127 1411 0 To Hopper's Bog 
 -CHAIN: 5918 1412 0 To Lower Delucia Passage 
--CHAIN: 6141 1430 0 To the Lost Lands 
+-EXIT: 6138 1409 0 To Britain Sewers 
+-EXIT: 6127 1411 0 To Hopper's Bog 
 -EXIT: 5899 1411 0 To the Trinsic Jungles 
+-EXIT: 6141 1430 0 To the Lost Lands 
 -EXIT: 6032 1498 0 To Britain 
