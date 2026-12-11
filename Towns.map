@@ -149,10 +149,6 @@
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 2434 438 0 Guild Hall 
--GUILD: 2907 709 0 The Colored Canvas 
--GUILD: 2888 744 0 The Musician's Hall 
--GUILD: 2841 907 0 Vesper Militia 
--GUILD: 2844 944 0 Banquet Hall 
 -GUILD: 616 980 0 Guild Hall 
 -GUILD: 4478 1126 0 Guild Hall 
 -GUILD: 3769 1190 0 Guild Hall 
@@ -233,7 +229,6 @@
 -MAGE: 1424 3975 0 Jhelom Mage 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
--MARKET: 3016 780 0 Fisherman's Wharf 
 -MARKET: 4481 1085 0 Farmer's Market 
 -MARKET: 611 2157 0 Farmer's Market 
 -MARKET: 1392 3824 0 Farmer's Market 
