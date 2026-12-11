@@ -16,13 +16,15 @@
 +TERRAIN: 5382 2343 0 Kos Heb West 
 +TERRAIN: 4484 3732 0 Lava Pool 
 +TERRAIN: 5460 2660 0 Lost Lands Desert 
-+TERRAIN: 3073 178 0 Lost Woods 
++TERRAIN: 3073 178 0 Lost Woods North 
++TERRAIN: 2895 413 0 Lost Woods South 
 +TERRAIN: 1028 1368 0 Rat Valley 
 +TERRAIN: 5706 2534 0 Reb'Gab Haras 
 +TERRAIN: 5724 2923 0 Sak Teb 
 +TERRAIN: 1740 994 0 Serpent's Pass 
 +TERRAIN: 5470 3515 0 Serpents Cousins 
-+TERRAIN: 2863 163 0 Spindle Woods 
++TERRAIN: 2863 163 0 Spindle Woods North 
++TERRAIN: 2743 435 0 Spindle Woods South 
 +TERRAIN: 1372 2294 0 Spiritwood 
 +TERRAIN: 5543 2618 0 The Oasis 
 +TERRAIN: 1528 3068 0 Trinsic Jungles 
