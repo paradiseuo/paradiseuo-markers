@@ -148,6 +148,7 @@
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 2434 438 0 Guild Hall 
+-GUILD: 2841 907 0 Vesper Militia 
 -GUILD: 2844 944 0 Banquet Hall 
 -GUILD: 616 980 0 Guild Hall 
 -GUILD: 4478 1126 0 Guild Hall 
@@ -374,7 +375,6 @@
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
 -WARRIORSGUILD: 2482 428 0 The New World Order 
--WARRIORSGUILD: 2841 907 0 The Champions of Light 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
 -WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
