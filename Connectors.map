@@ -1,27 +1,27 @@
 3
++CHAIN: 2404 218 0 North Mines Passage 
++CHAIN: 2763 875 0 Vesper Cemetery Passage 
++CHAIN: 1958 2068 0 Marble Island Passage 
++CHAIN: 5974 2694 0 Serpent Pillar (say sueacron) 
++CHAIN: 5266 2757 0 Serpent Pillar (say sueacron) 
++CHAIN: 2986 2887 0 Serpent Pillar (say doracron) 
++CHAIN: 5126 3144 0 Marble Island Passage 
++CHAIN: 425 3279 0 Serpent Pillar (say doracron) 
++CHAIN: 1628 3318 0 Delucia Passage 
++CHAIN: 6075 3330 0 Passage to Britain 
++CHAIN: 5696 3660 0 Vesper Cemetery Passage 
++CHAIN: 5138 3665 0 Delucia Passage 
++CHAIN: 6084 3674 0 Passage to North Mines 
++CHAIN: 5150 4063 0 Delucia Passage 
 +DUNGEON: 1492 1641 0 Britain Sewers 
-+EXIT: 5126 3144 0 Marble Island Passage 
-+LANDMARK: 1958 2068 0 Marble Island Passage 
-+POINT: 2404 218 0 North Mines Passage 
-+POINT: 2763 875 0 Vesper Cemetery Passage 
-+POINT: 5974 2694 0 Serpent Pillar (say sueacron) 
-+POINT: 5266 2757 0 Serpent Pillar (say sueacron) 
-+POINT: 2986 2887 0 Serpent Pillar (say doracron) 
-+POINT: 425 3279 0 Serpent Pillar (say doracron) 
-+POINT: 1628 3318 0 Delucia Passage 
-+POINT: 6075 3330 0 Passage to Britain 
-+POINT: 5696 3660 0 Vesper Cemetery Passage 
-+POINT: 5138 3665 0 Delucia Passage 
-+POINT: 6084 3674 0 Passage to North Mines 
-+POINT: 5150 4063 0 Delucia Passage 
 +TELEPORTER: 318 789 0 Yew Prison altar (to lighthouse) 
 +TELEPORTER: 4540 845 0 Portal to Papua (say recdu) 
 +TELEPORTER: 5671 2391 0 Lighthouse (to Yew Prison) 
 +TELEPORTER: 5733 3190 0 Portal to Moonglow (say recsu) 
 +TELEPORTER: 2494 3576 0 Temple Isle portal 
 +TELEPORTER: 5905 4069 0 Portal to Temple Isle 
--EXIT: 6026 1344 0 Delucia Passage [City of the Dead] 
--EXIT: 6004 1379 0 Delucia Passage 
--EXIT: 5899 1410 0 Delucia Passage [Trinsic forest] 
--EXIT: 6141 1430 0 to Hopper's Bog 
--EXIT: 6031 1500 0 to Britain 
+-CHAIN: 6026 1344 0 Delucia Passage [City of the Dead] 
+-CHAIN: 6004 1379 0 Delucia Passage 
+-CHAIN: 5899 1410 0 Delucia Passage [Trinsic forest] 
+-CHAIN: 6141 1430 0 to Hopper's Bog 
+-CHAIN: 6031 1500 0 to Britain 
