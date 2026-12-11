@@ -1,24 +1,24 @@
 3
-+POINT: 4539 890 0 from town center 
-+POINT: 4300 992 0 from town center 
-+POINT: 4671 1135 0 from town center 
-+POINT: 1124 3623 0 from main isle 
-+POINT: 1414 3828 0 from south isle or farms 
-+POINT: 1466 4015 0 from main isle 
-+TELEPORTER: 5217 18 0 to town 
-+TELEPORTER: 5199 71 0 to park 
-+TELEPORTER: 4540 898 0 to town center 
-+TELEPORTER: 4300 968 0 to town center 
++POINT: 4539 890 0 From the Town Center 
++POINT: 4300 992 0 From the Town Center 
++POINT: 4671 1135 0 From the Town Center 
++POINT: 1124 3623 0 From the Main Isle 
++POINT: 1414 3828 0 From the South Isle or the Farms 
++POINT: 1466 4015 0 From the Main Isle 
++TELEPORTER: 5217 18 0 To Town 
++TELEPORTER: 5199 71 0 To the Park 
++TELEPORTER: 4540 898 0 To the Town Center 
++TELEPORTER: 4300 968 0 To the Town Center 
 +TELEPORTER: 2618 977 0 Gate to Buccaneer's Den 
-+TELEPORTER: 4436 1107 0 to Lycaeum (west) 
-+TELEPORTER: 4449 1107 0 to mages (north) 
-+TELEPORTER: 4449 1115 0 to telescope (east) 
++TELEPORTER: 4436 1107 0 To the Lycaeum (West) 
++TELEPORTER: 4449 1107 0 To the Mages (North) 
++TELEPORTER: 4449 1115 0 To the Telescope (East) 
 +TELEPORTER: 4442 1122 0 Teleporter Park 
-+TELEPORTER: 4663 1134 0 to town center 
++TELEPORTER: 4663 1134 0 To the Town Center 
 +TELEPORTER: 2728 2133 0 Gate to mainland 
 +TELEPORTER: 1680 2471 0 Teleporter to Serpent's Hold 
 +TELEPORTER: 2959 3487 0 Teleporter to mainland 
-+TELEPORTER: 1142 3621 0 to main isle 
-+TELEPORTER: 1409 3824 0 to farms 
-+TELEPORTER: 1419 3832 0 to south isle 
-+TELEPORTER: 1406 3996 0 to main isle 
++TELEPORTER: 1142 3621 0 To the Main Isle 
++TELEPORTER: 1409 3824 0 To the Farms 
++TELEPORTER: 1419 3832 0 To the South Isle 
++TELEPORTER: 1406 3996 0 To the Main Isle 

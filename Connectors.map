@@ -11,17 +11,18 @@
 +CHAIN: 5126 3144 0 Marble Island Passage 
 +CHAIN: 5733 3190 0 Portal to Moonglow (say recsu) 
 +CHAIN: 425 3279 0 Serpent Pillar (say doracron) 
-+CHAIN: 1628 3318 0 Delucia Passage 
 +CHAIN: 6075 3330 0 Passage to Britain 
 +CHAIN: 2494 3576 0 Temple Isle portal 
 +CHAIN: 5696 3660 0 Vesper Cemetery Passage 
 +CHAIN: 5138 3665 0 Delucia Passage 
 +CHAIN: 6084 3674 0 Passage to North Mines 
-+CHAIN: 5150 4063 0 Delucia Passage 
 +CHAIN: 5905 4069 0 Portal to Temple Isle 
-+DUNGEON: 1492 1641 0 Britain Sewers 
--CHAIN: 6026 1344 0 Delucia Passage [City of the Dead] 
--CHAIN: 6004 1379 0 Delucia Passage 
--CHAIN: 5899 1410 0 Delucia Passage [Trinsic forest] 
--CHAIN: 6141 1430 0 to Hopper's Bog 
--CHAIN: 6031 1500 0 to Britain 
+-CHAIN: 6026 1344 0 To City of the Dead 
+-CHAIN: 6002 1378 0 To Delucia 
+-CHAIN: 6138 1409 0 To Britain Sewers 
+-CHAIN: 5961 1409 0 To Upper Delucia Passage 
+-CHAIN: 6127 1411 0 To Hopper's Bog 
+-CHAIN: 5918 1412 0 To Lower Delucia Passage 
+-CHAIN: 6141 1430 0 To the Lost Lands 
+-EXIT: 5899 1411 0 To the Trinsic Jungles 
+-EXIT: 6032 1498 0 To Britain 
