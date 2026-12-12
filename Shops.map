@@ -30,6 +30,7 @@
 -ARMS: 1456 3850 0 Jhelom Armory 
 -ARMS: 1475 3865 0 Call to Arms 
 -BAKER: 5351 56 0 Mage's Appetite 
+-BAKER: 2434 436 0 Crescent Mountain Rolls 
 -BAKER: 3000 764 0 The Twisted Oven 
 -BAKER: 559 995 0 The Jolly Baker 
 -BAKER: 4392 1068 0 Mage's Bread 
@@ -58,7 +59,7 @@
 -BANK: 2880 3472 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
--BARD: 2422 554 0 The Mystical Lute 
+-BARD: 2422 554 0 Minoc Music Hall 
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
 -BARDICGUILD: 3740 1197 0 Bards' Guild 
 -BARDICGUILD: 3665 2531 0 Bards' Guild 
@@ -105,7 +106,7 @@
 -CUSTOMS: 2943 935 0 Vesper Customs 
 -CUSTOMS: 3717 1228 0 Seaborne Ships 
 -CUSTOMS: 1476 1745 0 Customs 
--DOCKS: 2527 350 0 Minoc Docks 
+-DOCKS: 2527 348 0 Minoc Docks 
 -DOCKS: 517 778 0 Yew Docks 
 -DOCKS: 3028 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
@@ -161,6 +162,7 @@
 -INN: 5165 30 0 Seeker's Inn 
 -INN: 5310 34 0 Bunkhouse 
 -INN: 5218 175 0 Windy Inn 
+-INN: 2487 473 0 Miner's Rest 
 -INN: 610 810 0 Abbey Innkeeper 
 -INN: 2961 880 0 Vesper Youth Hostel 
 -INN: 2783 968 0 The Ironwood Inn 
@@ -181,6 +183,7 @@
 -INN: 2967 3408 0 The Broken Arrow Inn 
 -INN: 1360 3815 0 The Morning Star Inn 
 -INN: 5197 4060 0 The Barely Inn 
+-JEWELER: 2455 487 0 The Gem Factory 
 -JEWELER: 2877 722 0 The Shimmering Jewel 
 -JEWELER: 3778 1172 0 Jewel of the Isle 
 -JEWELER: 1655 1642 0 A Girl's Best Friend 
@@ -251,8 +254,9 @@
 -POINTOFINTEREST: 5265 3939 0 Watch Tower and Keep 
 -PROVISIONER: 5154 97 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
--PROVISIONER: 2530 550 0 The Survival Shop 
+-PROVISIONER: 2531 555 0 The Survival Shop 
 -PROVISIONER: 2992 639 0 The Adventurer's Supplies 
+-PROVISIONER: 2561 677 0 Traveler's Wares 
 -PROVISIONER: 2844 868 0 The Adventurer's Friend 
 -PROVISIONER: 4417 1064 0 The Scholar's Goods 
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
@@ -299,6 +303,7 @@
 -STABLE: 2905 3517 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5203 86 0 Windy Clothes 
+-TAILOR: 2527 547 0 The Iron Scissors 
 -TAILOR: 2960 623 0 The Spinning Wheel 
 -TAILOR: 2844 884 0 The Spinning Wheel 
 -TAILOR: 4458 1060 0 Scholar's Cut 
@@ -315,7 +320,7 @@
 -TAILOR: 1359 3781 0 Adventurer's Needle 
 -TAILOR: 1455 4006 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
--TANNER: 2524 524 0 The Stretched Hide 
+-TANNER: 2522 526 0 The Stretched Hide 
 -TANNER: 517 986 0 The Tanned Hide 
 -TANNER: 2860 999 0 Tanner's Shop 
 -TANNER: 3545 1178 0 Nujel'm Tannery 
