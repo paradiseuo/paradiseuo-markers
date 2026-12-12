@@ -217,7 +217,7 @@
 -MARKET: 611 2157 0 Farmer's Market 
 -MARKET: 1392 3824 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
--MINERSGUILD: 2503 429 0 The Golden Pick Axe 
+-MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
 -PAINTER: 4525 1060 0 Academy of Arts 
@@ -253,7 +253,7 @@
 -POINTOFINTEREST: 5265 3939 0 Watch Tower and Keep 
 -PROVISIONER: 5154 97 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
--PROVISIONER: 2531 555 0 The Survival Shop 
+-PROVISIONER: 2532 554 0 The Survival Shop 
 -PROVISIONER: 2992 639 0 The Adventurer's Supplies 
 -PROVISIONER: 2561 677 0 Traveler's Wares 
 -PROVISIONER: 2844 868 0 The Adventurer's Friend 
@@ -289,7 +289,7 @@
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
 -SHIPWRIGHT: 1452 3747 0 Sailor's Keeper 
 -SORCERERSGUILD: 4684 1412 0 Guild Hall 
--STABLE: 2526 375 0 Stables 
+-STABLE: 2527 375 0 Stables 
 -STABLE: 2874 662 0 Vesper Stallions 
 -STABLE: 1510 1543 0 The Bucking Horse Stables 
 -STABLE: 1385 1658 0 The Stables 
@@ -302,7 +302,7 @@
 -STABLE: 2905 3517 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5203 86 0 Windy Clothes 
--TAILOR: 2527 547 0 The Iron Scissors 
+-TAILOR: 2525 547 0 The Iron Scissors 
 -TAILOR: 2960 623 0 The Spinning Wheel 
 -TAILOR: 2844 884 0 The Spinning Wheel 
 -TAILOR: 4458 1060 0 Scholar's Cut 
