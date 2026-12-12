@@ -131,7 +131,6 @@
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
--GUILD: 2434 438 0 Guild Hall 
 -GUILD: 616 980 0 Guild Hall 
 -GUILD: 4478 1126 0 Guild Hall 
 -GUILD: 3769 1190 0 Guild Hall 
@@ -217,7 +216,6 @@
 -MARKET: 1392 3824 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 The Golden Pick Axe 
--MINERSGUILD: 2455 487 0 The Matewan 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
 -PAINTER: 4525 1060 0 Academy of Arts 
@@ -352,7 +350,6 @@
 -TINKER: 1404 3805 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
--WARRIORSGUILD: 2482 429 0 The New World Order 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
 -WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
