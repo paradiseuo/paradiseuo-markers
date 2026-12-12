@@ -9,7 +9,7 @@
 +TAVERN: 4543 2302 0 Winds Tavern 
 -ARCHERSGUILD: 554 2145 0 Rangers' Guild 
 -ARMOURERSGUILD: 1437 3884 0 Hand of Death 
--ARMS: 2533 576 0 Warrior's Battle Gear 
+-ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
 -ARMS: 2867 853 0 The Ironworks 
 -ARMS: 4392 1117 0 The Mighty Axe 
@@ -40,7 +40,7 @@
 -BAKER: 2975 3358 0 Plenty O' Dough 
 -BAKER: 1364 3732 0 Baker's Dozen 
 -BANK: 5346 74 0 Wind Bank 
--BANK: 2503 552 0 Bank of Minoc 
+-BANK: 2504 552 0 Bank of Minoc 
 -BANK: 2880 684 0 The Mint of Vesper 
 -BANK: 652 820 0 Abbey Banker 
 -BANK: 4471 1156 0 First Bank of Moonglow and Tinkers' Guild 
@@ -58,12 +58,12 @@
 -BANK: 2880 3472 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
--BARD: 2424 555 0 The Mystical Lute 
+-BARD: 2422 554 0 The Mystical Lute 
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
 -BARDICGUILD: 3740 1197 0 Bards' Guild 
 -BARDICGUILD: 3665 2531 0 Bards' Guild 
 -BEEKEEPER: 2957 706 0 The Busy Bees 
--BLACKSMITH: 2471 564 0 The Forgery 
+-BLACKSMITH: 2471 563 0 The Forgery 
 -BLACKSMITH: 3546 1185 0 Nujel'm Blacksmith 
 -BLACKSMITH: 3554 1202 0 Public Smithing 
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
@@ -80,7 +80,7 @@
 -BOWYER: 624 1147 0 Great Oak Bowyer 
 -BOWYER: 590 2205 0 Bloody Bowman 
 -BOWYER: 3054 3369 0 Silver Serpent Bows 
--BUTCHER: 2438 410 0 The Slaughtered Cow 
+-BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
 -BUTCHER: 529 1008 0 Yew's Finest Cuts 
 -BUTCHER: 4395 1137 0 The Fatted Calf 
@@ -92,7 +92,7 @@
 -BUTCHER: 5700 3279 0 The Southside Butchery 
 -BUTCHER: 2912 3485 0 Serpent Hold Meats 
 -BUTCHER: 1457 4028 0 Finest Cuts 
--CARPENTER: 2513 477 0 The Oak Throne 
+-CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 570 1015 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1085 0 The Mage's Seat 
@@ -142,7 +142,7 @@
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1418 3703 0 Guild Hall 
 -HEALER: 5263 129 0 Wind Healer 
--HEALER: 2577 599 0 The Healing Hand 
+-HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
 -HEALER: 532 958 0 Healer of Yew 
 -HEALER: 647 1087 0 Deep Forest Healing 
@@ -215,7 +215,7 @@
 -MARKET: 611 2157 0 Farmer's Market 
 -MARKET: 1392 3824 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
--MINERSGUILD: 2505 432 0 The Golden Pick Axe 
+-MINERSGUILD: 2503 429 0 The Golden Pick Axe 
 -MINERSGUILD: 2455 487 0 The Matewan 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
@@ -252,8 +252,8 @@
 -POINTOFINTEREST: 1397 3744 0 The Dueling Pit 
 -POINTOFINTEREST: 5265 3939 0 Watch Tower and Keep 
 -PROVISIONER: 5154 97 0 Mage's Things 
--PROVISIONER: 2453 425 0 The Old Miners' Supplies 
--PROVISIONER: 2532 548 0 The Survival Shop 
+-PROVISIONER: 2453 429 0 The Old Miners' Supplies 
+-PROVISIONER: 2530 550 0 The Survival Shop 
 -PROVISIONER: 2992 639 0 The Adventurer's Supplies 
 -PROVISIONER: 2844 868 0 The Adventurer's Friend 
 -PROVISIONER: 4417 1064 0 The Scholar's Goods 
@@ -325,7 +325,7 @@
 -TANNER: 2707 2178 0 Buccaneer's Den Leatherworks 
 -TANNER: 3602 2615 0 Better Leather Tannery 
 -TANNER: 1991 2867 0 Trinsic Fine Skins 
--TAVERN: 2475 397 0 The Barnacle 
+-TAVERN: 2476 400 0 The Barnacle 
 -TAVERN: 2900 909 0 The Marsh Hall 
 -TAVERN: 3770 1228 0 Mystical Spirits 
 -TAVERN: 3736 1255 0 The Silver Bow 
@@ -344,14 +344,14 @@
 -THEATER: 3685 2477 0 First Academy of Music 
 -THEATER: 1424 4016 0 Performing Arts Center 
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
--TINKER: 2461 457 0 Gears and Gadgets 
+-TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
 -TINKER: 2940 3500 0 Tinker of the Isle 
 -TINKER: 1404 3805 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
--WARRIORSGUILD: 2482 428 0 The New World Order 
+-WARRIORSGUILD: 2482 429 0 The New World Order 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
 -WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
